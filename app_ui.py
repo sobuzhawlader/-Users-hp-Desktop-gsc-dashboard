@@ -2613,9 +2613,16 @@ def render_auth_page(auth_url=None, is_dark=False):
         # 3. Main Elevated Card
         with st.container(key="auth_main_card", border=True):
             # Floating Google App Icon, Title, Subtitle, and 3 Feature Badges
-            _render_safe_html("""
+            import textwrap as _textwrap
+            st.markdown(_textwrap.dedent("""
             <div style="padding: 36px 40px 0 40px; text-align: center;">
-                <div style="width: 40px; height: 40px; margin: 0 auto 16px auto; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='%234285F4' d='M43.6 20.1H42V20H24v8h11.3C33.7 33.7 29.3 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8.1 3.1l5.7-5.7C34.4 6.6 29.5 4.8 24 4.8 13.4 4.8 4.8 13.4 4.8 24S13.4 43.2 24 43.2c10.6 0 19.2-8.6 19.2-19.2 0-1.3-.1-2.6-.4-3.9z'/%3E%3Cpath fill='%23EA4335' d='M6.3 14.7l6.6 4.8C14.7 16.1 19 13.6 24 13.6c3.1 0 5.9 1.2 8.1 3.1l5.7-5.7C34.4 6.6 29.5 4.8 24 4.8c-7.7 0-14.4 4.3-17.7 9.9z'/%3E%3Cpath fill='%23FBBC05' d='M24 43.2c5.3 0 10.1-1.8 13.8-4.9l-6.4-5.3c-2.1 1.4-4.6 2.2-7.4 2.2-5.3 0-9.7-3.6-11.3-8.5l-6.6 5.1C9.5 38.3 16.2 43.2 24 43.2z'/%3E%3Cpath fill='%2334A853' d='M43.6 20.1H42V20H24v8h11.3c-.9 2.7-2.6 4.9-4.9 6.5l6.4 5.3c4.7-4.4 7.6-10.8 7.6-18.7 0-1.3-.1-2.6-.4-3.9z'/%3E%3C/svg%3E"); background-size: contain; background-repeat: no-repeat; background-position: center;">
+                <div style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px auto;">
+                    <svg width="40" height="40" viewBox="0 0 48 48">
+                        <path fill="#4285F4" d="M43.6 20.1H42V20H24v8h11.3C33.7 33.7 29.3 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8.1 3.1l5.7-5.7C34.4 6.6 29.5 4.8 24 4.8 13.4 4.8 4.8 13.4 4.8 24S13.4 43.2 24 43.2c10.6 0 19.2-8.6 19.2-19.2 0-1.3-.1-2.6-.4-3.9z"/>
+                        <path fill="#EA4335" d="M6.3 14.7l6.6 4.8C14.7 16.1 19 13.6 24 13.6c3.1 0 5.9 1.2 8.1 3.1l5.7-5.7C34.4 6.6 29.5 4.8 24 4.8c-7.7 0-14.4 4.3-17.7 9.9z"/>
+                        <path fill="#FBBC05" d="M24 43.2c5.3 0 10.1-1.8 13.8-4.9l-6.4-5.3c-2.1 1.4-4.6 2.2-7.4 2.2-5.3 0-9.7-3.6-11.3-8.5l-6.6 5.1C9.5 38.3 16.2 43.2 24 43.2z"/>
+                        <path fill="#34A853" d="M43.6 20.1H42V20H24v8h11.3c-.9 2.7-2.6 4.9-4.9 6.5l6.4 5.3c4.7-4.4 7.6-10.8 7.6-18.7 0-1.3-.1-2.6-.4-3.9z"/>
+                    </svg>
                 </div>
                 <div style="font-size: 24px; font-weight: 400; color: #202124; margin-bottom: 8px;">
                     Sign in
@@ -2624,7 +2631,7 @@ def render_auth_page(auth_url=None, is_dark=False):
                     to continue to GSC Pro
                 </div>
             </div>
-            """)
+""").strip(), unsafe_allow_html=True)
 
             # Callbacks for auth state transitions
             def _handle_demo_login():
