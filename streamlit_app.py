@@ -2401,21 +2401,17 @@ def _render_safe_html(html_code: str):
 
 def render_auth_page(auth_url=None, is_dark=False):
     """
-    Renders the modern, clean, enterprise-grade Authentication Gate matching the Stitch SaaS design.
-    100% Pixel Fidelity with Stitch SaaS mockup:
-      - Full-bleed Top SaaS Navigation Bar (RANKSEO / Enterprise Suite v2.4, Systems Operational, Documentation)
-      - Pure Dot-Grid Canvas Background across entire viewport
-      - Floating Centered Elevated Card with cyan-blue top gradient accent
-      - Multi-color Google App Icon in elevated squircle
-      - Google Search Console Enterprise Suite Title & Subtitle
-      - 3 Feature Badges: Real-Time Indexing, Keyword Intelligence, SOC2 Type II Certified
-      - Google Account Email input with @ prefix and OPT badge
-      - Primary Action: Continue with Google (Google multi-color logo)
+    Renders the Authentication Gate styled after Google's real sign-in page:
+      - Plain white page, no top navigation bar
+      - Centered white card (450px, 8px radius, 1px #dadce0 border)
+      - Google "G" logo, "Sign in" heading, "to continue to GSC Pro" subtext
+      - Google Account Email input (plain Google-style outline field)
+      - Primary Action: Continue with Google (solid Google-blue button)
       - Center Divider: OR EXPLORE SANDBOX
-      - Secondary Action: ⚡ Explore Live Demo Sandbox (warm amber button)
-      - Trust Box: Read-Only & In-Memory notice with green padlock
+      - Secondary Action: Explore Live Demo Sandbox (outlined secondary button)
+      - Trust Box: Read-Only & In-Memory notice (light grey, Google palette)
       - 2 Sleek Expanders: Service Account JSON & Setup Guide with circular chevrons
-      - Full-bleed Bottom Compliance Footer
+      - Google-style Bottom Footer: language selector look + Help / Privacy / Terms links
     """
     _render_safe_html("""
     <style>
@@ -2423,7 +2419,6 @@ def render_auth_page(auth_url=None, is_dark=False):
     html, body, [data-testid="stAppViewContainer"], .main, .stApp {
         background-color: #ffffff !important;
         background-image: none !important;
-        background-size: 24px 24px !important;
         min-height: 100vh !important;
         font-family: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
     }
@@ -2456,24 +2451,10 @@ def render_auth_page(auth_url=None, is_dark=False):
         margin: 0 !important;
     }
 
-    /* 4. Top SaaS Navigation Bar (Full-Bleed Edge-to-Edge) */
-    .auth-top-nav {
-        display: flex !important;
-        align-items: center !important;
-        justify-content: space-between !important;
-        padding: 13px 40px !important;
-        background: #ffffff !important;
-        border-bottom: 1px solid #dadce0 !important;
-        width: 100vw !important;
-        margin-left: calc(-50vw + 50%) !important;
-        margin-right: calc(-50vw + 50%) !important;
-        box-sizing: border-box !important;
-    }
-
     /* 5. Center Stage Container */
     .st-key-auth_center_stage {
-        max-width: 580px !important;
-        margin: 36px auto 0 auto !important;
+        max-width: 450px !important;
+        margin: 64px auto 0 auto !important;
         padding: 0 16px !important;
     }
 
@@ -2483,66 +2464,29 @@ def render_auth_page(auth_url=None, is_dark=False):
     .st-key-auth_main_card[data-testid="stVerticalBlockBorderWrapper"] {
         background: #ffffff !important;
         border: 1px solid #dadce0 !important;
-        border-radius: 20px !important;
-        box-shadow: 0 20px 40px -15px rgba(15, 23, 42, 0.05) !important;
-        padding: 0 0 24px 0 !important;
+        border-radius: 8px !important;
+        box-shadow: 0 2px 6px rgba(60, 64, 67, 0.15) !important;
+        padding: 0 0 36px 0 !important;
         overflow: hidden !important;
         position: relative !important;
         margin-bottom: 14px !important;
     }
 
-    /* Top Cyan-Blue Accent Gradient Strip */
-    .auth-top-accent {
-        height: 4px !important;
-        width: 100% !important;
-        background: linear-gradient(90deg, #4285f4 0%, #1a73e8 100%) !important;
-        margin: 0 !important;
-    }
-
     /* Email Input Field with @ and OPT indicators */
     .st-key-auth_login_email_input {
-        margin: 0 32px 14px 32px !important;
+        margin: 0 40px 16px 40px !important;
         position: relative !important;
     }
     .st-key-auth_login_email_input div[data-testid="stTextInputRootElement"] {
         position: relative !important;
     }
-    .st-key-auth_login_email_input div[data-testid="stTextInputRootElement"]::before {
-        content: "@";
-        position: absolute;
-        left: 14px;
-        top: 50%;
-        transform: translateY(-50%);
-        color: #94a3b8;
-        font-size: 14px;
-        font-weight: 600;
-        z-index: 5;
-        pointer-events: none;
-    }
-    .st-key-auth_login_email_input div[data-testid="stTextInputRootElement"]::after {
-        content: "OPT";
-        position: absolute;
-        right: 12px;
-        top: 50%;
-        transform: translateY(-50%);
-        background: #f1f5f9;
-        color: #5f6368;
-        border: 1px solid #dadce0;
-        border-radius: 4px;
-        padding: 1px 6px;
-        font-size: 9.5px;
-        font-weight: 700;
-        letter-spacing: 0.5px;
-        z-index: 5;
-        pointer-events: none;
-    }
     .st-key-auth_login_email_input input {
-        padding-left: 36px !important;
-        padding-right: 54px !important;
-        height: 44px !important;
-        border-radius: 10px !important;
+        padding-left: 16px !important;
+        padding-right: 16px !important;
+        height: 48px !important;
+        border-radius: 4px !important;
         border: 1px solid #dadce0 !important;
-        font-size: 13.5px !important;
+        font-size: 16px !important;
         background: #ffffff !important;
         color: #202124 !important;
         box-shadow: none !important;
@@ -2554,17 +2498,17 @@ def render_auth_page(auth_url=None, is_dark=False):
 
     /* Primary Google Sign-In Button */
     .st-key-btn_auth_google_login {
-        margin: 0 32px 14px 32px !important;
+        margin: 0 40px 16px 40px !important;
     }
     .st-key-btn_auth_google_login button {
-        background-color: #ffffff !important;
-        color: #202124 !important;
-        border: 1px solid #cbd5e1 !important;
-        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
-        font-weight: 600 !important;
+        background-color: #1a73e8 !important;
+        color: #ffffff !important;
+        border: 1px solid #1a73e8 !important;
+        box-shadow: 0 1px 2px rgba(60, 64, 67, 0.3) !important;
+        font-weight: 500 !important;
         font-size: 14px !important;
-        height: 44px !important;
-        border-radius: 10px !important;
+        height: 40px !important;
+        border-radius: 8px !important;
         width: 100% !important;
         transition: all 0.2s ease !important;
         display: flex !important;
@@ -2572,50 +2516,40 @@ def render_auth_page(auth_url=None, is_dark=False):
         justify-content: center !important;
     }
     .st-key-btn_auth_google_login button:hover {
-        background-color: #ffffff !important;
-        border-color: #94a3b8 !important;
-        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08) !important;
-    }
-    .st-key-btn_auth_google_login button p::before {
-        content: "";
-        display: inline-block;
-        width: 18px;
-        height: 18px;
-        margin-right: 8px;
-        vertical-align: -3px;
-        background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><path fill="%234285F4" d="M43.6 20.1H42V20H24v8h11.3C33.7 33.7 29.3 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8.1 3.1l5.7-5.7C34.4 6.6 29.5 4.8 24 4.8 13.4 4.8 4.8 13.4 4.8 24S13.4 43.2 24 43.2c10.6 0 19.2-8.6 19.2-19.2 0-1.3-.1-2.6-.4-3.9z"/><path fill="%23EA4335" d="M6.3 14.7l6.6 4.8C14.7 16.1 19 13.6 24 13.6c3.1 0 5.9 1.2 8.1 3.1l5.7-5.7C34.4 6.6 29.5 4.8 24 4.8c-7.7 0-14.4 4.3-17.7 9.9z"/><path fill="%23FBBC05" d="M24 43.2c5.3 0 10.1-1.8 13.8-4.9l-6.4-5.3c-2.1 1.4-4.6 2.2-7.4 2.2-5.3 0-9.7-3.6-11.3-8.5l-6.6 5.1C9.5 38.3 16.2 43.2 24 43.2z"/><path fill="%2334A853" d="M43.6 20.1H42V20H24v8h11.3c-.9 2.7-2.6 4.9-4.9 6.5l6.4 5.3c4.7-4.4 7.6-10.8 7.6-18.7 0-1.3-.1-2.6-.4-3.9z"/></svg>');
-        background-size: contain;
-        background-repeat: no-repeat;
+        background-color: #1765cc !important;
+        border-color: #1765cc !important;
+        color: #ffffff !important;
+        box-shadow: 0 1px 3px rgba(60, 64, 67, 0.3) !important;
     }
 
     /* Secondary Live Demo Sandbox Button (Warm Amber) */
     .st-key-btn_auth_demo_explore {
-        margin: 0 32px 14px 32px !important;
+        margin: 0 40px 16px 40px !important;
     }
     .st-key-btn_auth_demo_explore button {
         background-color: #ffffff !important;
         color: #1a73e8 !important;
         border: 1px solid #dadce0 !important;
-        box-shadow: 0 1px 3px rgba(60, 64, 67, 0.1) !important;
+        box-shadow: none !important;
         font-weight: 500 !important;
         font-size: 14px !important;
-        height: 44px !important;
+        height: 40px !important;
         border-radius: 8px !important;
         width: 100% !important;
         transition: all 0.2s ease !important;
     }
     .st-key-btn_auth_demo_explore button:hover {
-        background-color: #f1f3f4 !important;
-        border-color: #bdc1c6 !important;
+        background-color: #f8f9fa !important;
+        border-color: #dadce0 !important;
         color: #1765cc !important;
-        box-shadow: 0 2px 6px rgba(60, 64, 67, 0.1) !important;
+        box-shadow: none !important;
     }
 
     /* Sleek Expanders matching Stitch Mockup */
     .st-key-auth_center_stage [data-testid="stExpander"] {
         background: #ffffff !important;
         border: 1px solid #dadce0 !important;
-        border-radius: 14px !important;
+        border-radius: 8px !important;
         box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03) !important;
         margin-bottom: 12px !important;
         overflow: hidden !important;
@@ -2623,7 +2557,7 @@ def render_auth_page(auth_url=None, is_dark=False):
     .st-key-auth_center_stage [data-testid="stExpander"] details summary {
         padding: 13px 18px !important;
         background: #ffffff !important;
-        border-radius: 14px !important;
+        border-radius: 8px !important;
         font-size: 13.5px !important;
         font-weight: 600 !important;
         color: #202124 !important;
@@ -2646,96 +2580,54 @@ def render_auth_page(auth_url=None, is_dark=False):
         margin-right: 12px !important;
     }
 
-    /* Full-Bleed Enterprise Compliance Footer */
+    /* Google Sign-In Style Bottom Footer (card width, centered) */
     .auth-bottom-footer {
         display: flex !important;
         align-items: center !important;
         justify-content: space-between !important;
-        padding: 16px 40px !important;
-        border-top: 1px solid #dadce0 !important;
-        margin-top: 40px !important;
-        font-size: 11.5px !important;
+        padding: 0 8px !important;
+        border-top: none !important;
+        margin: 24px auto 0 auto !important;
+        max-width: 450px !important;
+        font-size: 12px !important;
         color: #5f6368 !important;
         flex-wrap: wrap !important;
         gap: 12px !important;
-        width: 100vw !important;
-        margin-left: calc(-50vw + 50%) !important;
-        margin-right: calc(-50vw + 50%) !important;
         box-sizing: border-box !important;
+    }
+    .auth-bottom-footer a {
+        color: #5f6368 !important;
+        text-decoration: none !important;
+    }
+    .auth-bottom-footer a:hover {
+        color: #202124 !important;
+        text-decoration: underline !important;
     }
     </style>
     """)
 
-    # 1. Top SaaS Navigation Bar (Full Width)
-    _render_safe_html("""
-    <div class="auth-top-nav">
-        <div style="display: flex; align-items: center; gap: 10px;">
-            <div style="width: 30px; height: 30px; background: #1a73e8; border-radius: 8px; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 6px rgba(26,115,232,0.3);">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="white">
-                    <path d="M12 4L3 20h18L12 4z"/>
-                </svg>
-            </div>
-            <span style="font-weight: 800; font-size: 16px; letter-spacing: -0.3px; color: #202124;">
-                RANK<span style="color: #1a73e8;">SEO</span>
-            </span>
-            <span style="color: #cbd5e1; margin: 0 4px; font-weight: 300;">/</span>
-            <span style="display: inline-flex; align-items: center; gap: 6px; background: #e8f0fe; color: #1e40af; border: 1px solid #d2e3fc; padding: 2.5px 10px; border-radius: 9999px; font-size: 11.5px; font-weight: 600;">
-                <span style="width: 6px; height: 6px; background: #1a73e8; border-radius: 50%;"></span>
-                Enterprise Suite v2.4
-            </span>
-        </div>
-
-        <div style="display: flex; align-items: center; gap: 18px;">
-            <span style="display: inline-flex; align-items: center; gap: 6px; background: #f0fdf4; color: #15803d; border: 1px solid #bbf7d0; padding: 3px 12px; border-radius: 9999px; font-size: 11.5px; font-weight: 600;">
-                <span style="width: 7px; height: 7px; background: #16a34a; border-radius: 50%;"></span>
-                Systems Operational
-            </span>
-            <a href="https://developers.google.com/search/docs" target="_blank" style="text-decoration: none; color: #475569; font-size: 12.5px; font-weight: 500; display: inline-flex; align-items: center; gap: 4px;">
-                Documentation 
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                    <polyline points="15 3 21 3 21 9"></polyline>
-                    <line x1="10" y1="14" x2="21" y2="3"></line>
-                </svg>
-            </a>
-        </div>
-    </div>
-    """)
+    # 1. Google sign-in has no top navigation bar (plain white page)
 
     # 2. Centered Stage
     with st.container(key="auth_center_stage"):
         # 3. Main Elevated Card
         with st.container(key="auth_main_card", border=True):
-            # Top Cyan-Blue Accent Bar
-            _render_safe_html('<div class="auth-top-accent"></div>')
-
             # Floating Google App Icon, Title, Subtitle, and 3 Feature Badges
             _render_safe_html("""
-            <div style="padding: 24px 32px 0 32px; text-align: center;">
-                <div style="width: 58px; height: 58px; background: #ffffff; border-radius: 16px; border: 1px solid #f1f5f9; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06); display: flex; align-items: center; justify-content: center; margin: 0 auto 16px auto;">
-                    <svg width="28" height="28" viewBox="0 0 48 48">
+            <div style="padding: 36px 40px 0 40px; text-align: center;">
+                <div style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px auto;">
+                    <svg width="40" height="40" viewBox="0 0 48 48">
                         <path fill="#4285F4" d="M43.6 20.1H42V20H24v8h11.3C33.7 33.7 29.3 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8.1 3.1l5.7-5.7C34.4 6.6 29.5 4.8 24 4.8 13.4 4.8 4.8 13.4 4.8 24S13.4 43.2 24 43.2c10.6 0 19.2-8.6 19.2-19.2 0-1.3-.1-2.6-.4-3.9z"/>
                         <path fill="#EA4335" d="M6.3 14.7l6.6 4.8C14.7 16.1 19 13.6 24 13.6c3.1 0 5.9 1.2 8.1 3.1l5.7-5.7C34.4 6.6 29.5 4.8 24 4.8c-7.7 0-14.4 4.3-17.7 9.9z"/>
                         <path fill="#FBBC05" d="M24 43.2c5.3 0 10.1-1.8 13.8-4.9l-6.4-5.3c-2.1 1.4-4.6 2.2-7.4 2.2-5.3 0-9.7-3.6-11.3-8.5l-6.6 5.1C9.5 38.3 16.2 43.2 24 43.2z"/>
                         <path fill="#34A853" d="M43.6 20.1H42V20H24v8h11.3c-.9 2.7-2.6 4.9-4.9 6.5l6.4 5.3c4.7-4.4 7.6-10.8 7.6-18.7 0-1.3-.1-2.6-.4-3.9z"/>
                     </svg>
                 </div>
-                <div style="font-size: 24px; font-weight: 800; color: #202124; letter-spacing: -0.5px; margin-bottom: 8px;">
-                    Google Search Console Enterprise Suite
+                <div style="font-size: 24px; font-weight: 400; color: #202124; margin-bottom: 8px;">
+                    Sign in
                 </div>
-                <div style="font-size: 13.5px; color: #5f6368; line-height: 1.5; margin-bottom: 20px; max-width: 440px; margin-left: auto; margin-right: auto;">
-                    Connect your Google account to access real-time SEO analytics, indexing automation, and keyword intelligence.
-                </div>
-                <div style="display: flex; justify-content: center; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 22px;">
-                    <span style="background: #e8f0fe; color: #1a73e8; border: 1px solid #d2e3fc; padding: 4px 12px; border-radius: 9999px; font-size: 11.5px; font-weight: 600; display: inline-flex; align-items: center; gap: 5px;">
-                        ⚡ Real-Time Indexing
-                    </span>
-                    <span style="background: #faf5ff; color: #7c3aed; border: 1px solid #f3e8ff; padding: 4px 12px; border-radius: 9999px; font-size: 11.5px; font-weight: 600; display: inline-flex; align-items: center; gap: 5px;">
-                        📈 Keyword Intelligence
-                    </span>
-                    <span style="background: #f1f5f9; color: #475569; border: 1px solid #e2e8f0; padding: 4px 12px; border-radius: 9999px; font-size: 11.5px; font-weight: 600; display: inline-flex; align-items: center; gap: 5px;">
-                        🛡️ SOC2 Type II Certified
-                    </span>
+                <div style="font-size: 16px; color: #202124; line-height: 1.5; margin-bottom: 32px;">
+                    to continue to GSC Pro
                 </div>
             </div>
             """)
@@ -2818,12 +2710,12 @@ def render_auth_page(auth_url=None, is_dark=False):
 
             # Divider: OR EXPLORE SANDBOX
             _render_safe_html("""
-            <div style="display: flex; align-items: center; margin: 16px 32px 18px 32px;">
-                <div style="flex: 1; height: 1px; background: #e2e8f0;"></div>
-                <span style="padding: 0 12px; color: #94a3b8; font-size: 10.5px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase;">
+            <div style="display: flex; align-items: center; margin: 16px 40px 18px 40px;">
+                <div style="flex: 1; height: 1px; background: #dadce0;"></div>
+                <span style="padding: 0 12px; color: #5f6368; font-size: 10.5px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase;">
                     OR EXPLORE SANDBOX
                 </span>
-                <div style="flex: 1; height: 1px; background: #e2e8f0;"></div>
+                <div style="flex: 1; height: 1px; background: #dadce0;"></div>
             </div>
             """)
 
@@ -2838,13 +2730,13 @@ def render_auth_page(auth_url=None, is_dark=False):
 
             # Read-Only Trust Banner (inside the card)
             _render_safe_html("""
-            <div style="margin: 18px 32px 0 32px; background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 10px; padding: 12px 14px; display: flex; align-items: center; gap: 10px;">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;">
+            <div style="margin: 18px 40px 0 40px; background: #f8f9fa; border: 1px solid #dadce0; border-radius: 8px; padding: 12px 14px; display: flex; align-items: center; gap: 10px;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5f6368" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;">
                     <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
                     <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
                 </svg>
-                <div style="font-size: 11.5px; color: #334155; line-height: 1.45;">
-                    <b style="color: #0f172a;">Read-Only &amp; In-Memory:</b> Your credentials and Search Console telemetry are processed in strictly isolated, volatile memory sessions.
+                <div style="font-size: 11.5px; color: #5f6368; line-height: 1.45;">
+                    <b style="color: #202124;">Read-Only &amp; In-Memory:</b> Your credentials and Search Console telemetry are processed in strictly isolated, volatile memory sessions.
                 </div>
             </div>
             """)
@@ -2901,31 +2793,19 @@ def render_auth_page(auth_url=None, is_dark=False):
             If your verified site doesn't appear immediately, verify you are signed into the Google Account that holds ownership or user rights in Search Console.
             """)
 
-    # 5. Bottom Enterprise Compliance Footer (Full Width)
+    # 5. Bottom Google Sign-In Style Footer (language + Help / Privacy / Terms)
     _render_safe_html("""
     <div class="auth-bottom-footer">
-        <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
-            <span>Privacy Policy</span>
-            <span style="color: #cbd5e1;">•</span>
-            <span>Terms of Service</span>
-            <span style="color: #cbd5e1;">•</span>
-            <span>Compliance &amp; Trust</span>
-            <span style="color: #cbd5e1;">•</span>
-            <span style="display: inline-flex; align-items: center; gap: 4px; color: #059669; font-weight: 600;">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2">
-                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-                </svg>
-                256-Bit TLS Encryption
-            </span>
+        <div style="display: flex; align-items: center; gap: 4px; color: #202124;">
+            <span>English (United States)</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#5f6368">
+                <path d="M7 10l5 5 5-5z"/>
+            </svg>
         </div>
-        <div style="display: flex; align-items: center; gap: 10px;">
-            <span style="display: inline-flex; align-items: center; gap: 6px; background: #f1f5f9; border: 1px solid #e2e8f0; padding: 3px 10px; border-radius: 9999px; font-size: 11px; font-weight: 600; color: #475569;">
-                <span style="width: 6px; height: 6px; background: #10b981; border-radius: 50%;"></span>
-                US-EAST-1
-            </span>
-            <span style="display: inline-flex; align-items: center; gap: 4px; border: 1px solid #e2e8f0; background: #ffffff; padding: 3px 10px; border-radius: 9999px; font-size: 11px; font-weight: 500; color: #475569; box-shadow: 0 1px 2px rgba(0,0,0,0.04);">
-                &lt; Manage app
-            </span>
+        <div style="display: flex; align-items: center; gap: 24px;">
+            <a href="https://support.google.com/accounts" target="_blank">Help</a>
+            <a href="https://policies.google.com/privacy" target="_blank">Privacy</a>
+            <a href="https://policies.google.com/terms" target="_blank">Terms</a>
         </div>
     </div>
     """)
