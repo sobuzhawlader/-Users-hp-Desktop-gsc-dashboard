@@ -202,7 +202,7 @@ def inject_dashboard_styles(is_dark=False):
             top: 12px !important;
             left: 12px !important;
             background-color: #ffffff !important;
-            border: 1px solid #e2e8f0 !important;
+            border: 1px solid #dadce0 !important;
             border-radius: 6px !important;
             box-shadow: 0 2px 5px rgba(0,0,0,0.1) !important;
             pointer-events: auto !important;
@@ -218,7 +218,7 @@ def inject_dashboard_styles(is_dark=False):
             opacity: 1 !important;
             pointer-events: auto !important;
             cursor: pointer !important;
-            color: #1e293b !important;
+            color: #202124 !important;
         }
     
         [data-testid="collapsedControl"] *,
@@ -232,6 +232,9 @@ def inject_dashboard_styles(is_dark=False):
         section[data-testid="stSidebar"] {
             visibility: visible !important;
             opacity: 1 !important;
+            width: 256px !important;
+            min-width: 256px !important;
+            max-width: 256px !important;
             transition: transform 0.3s ease, margin-left 0.3s ease, width 0.3s ease !important;
         }
     
@@ -305,8 +308,8 @@ def inject_dashboard_styles(is_dark=False):
 
         /* Sidebar item typography */
         section[data-testid="stSidebar"] button {
-            font-size: 13px !important;
-            font-weight: 500 !important;
+            font-size: 14px !important;
+            font-weight: 400 !important;
             font-family: 'Roboto', 'Google Sans', Arial, sans-serif !important;
         }
     
@@ -316,7 +319,7 @@ def inject_dashboard_styles(is_dark=False):
             width: 100%;
             margin: 24px auto 14px auto;
             background-color: #ffffff;
-            border: 1px solid #e2e8f0;
+            border: 1px solid #dadce0;
             border-radius: 16px;
             box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
             padding: 36px 32px 24px 32px;
@@ -326,7 +329,7 @@ def inject_dashboard_styles(is_dark=False):
         .claude-login-title {
             font-size: 24px !important;
             font-weight: 700 !important;
-            color: #0f172a !important;
+            color: #202124 !important;
             text-align: center !important;
             margin: 0 0 8px 0 !important;
             letter-spacing: -0.4px !important;
@@ -334,7 +337,7 @@ def inject_dashboard_styles(is_dark=False):
         }
         .claude-login-subtitle {
             font-size: 13.5px !important;
-            color: #64748b !important;
+            color: #5f6368 !important;
             text-align: center !important;
             margin: 0 0 20px 0 !important;
             line-height: 1.5 !important;
@@ -386,20 +389,20 @@ def inject_dashboard_styles(is_dark=False):
         .claude-or-divider::before, .claude-or-divider::after {
             content: '' !important;
             flex: 1 !important;
-            border-bottom: 1px solid #e2e8f0 !important;
+            border-bottom: 1px solid #dadce0 !important;
         }
         .claude-or-divider span {
             padding: 0 14px !important;
-            color: #94a3b8 !important;
+            color: #5f6368 !important;
             font-size: 11.5px !important;
             font-weight: 600 !important;
             text-transform: uppercase !important;
             letter-spacing: 0.8px !important;
         }
         .claude-black-btn button {
-            background-color: #000000 !important;
+            background-color: #1a73e8 !important;
             color: #ffffff !important;
-            border: 1px solid #000000 !important;
+            border: 1px solid #1a73e8 !important;
             border-radius: 8px !important;
             height: 44px !important;
             font-size: 14.5px !important;
@@ -407,13 +410,13 @@ def inject_dashboard_styles(is_dark=False):
             transition: background-color 0.15s ease !important;
         }
         .claude-black-btn button:hover {
-            background-color: #1f2937 !important;
-            border-color: #1f2937 !important;
+            background-color: #1765cc !important;
+            border-color: #1765cc !important;
             color: #ffffff !important;
         }
         .claude-sec-note {
             font-size: 11.5px !important;
-            color: #94a3b8 !important;
+            color: #5f6368 !important;
             text-align: center !important;
             margin-top: 18px !important;
             margin-bottom: 14px !important;
@@ -478,8 +481,8 @@ def inject_dashboard_styles(is_dark=False):
     if is_dark:
         st.markdown("""
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
-        * { font-family: 'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap');
+        * { font-family: 'Roboto', 'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
         
         /* Deep Tech Dark Canvas */
         html, body, [class*="css"], .stApp, .main, [data-testid="stAppViewContainer"] { 
@@ -1149,14 +1152,14 @@ def inject_dashboard_styles(is_dark=False):
         # Authentic Google Search Console Light Theme
         st.markdown("""
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
-        * { font-family: 'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap');
+        * { font-family: 'Roboto', 'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
         
         /* Google Search Console Clean Light Canvas */
         html, body, [class*="css"], .stApp, .main, [data-testid="stAppViewContainer"] { 
-            background-color: #f8fafc !important; 
+            background-color: #ffffff !important; 
             background-image: none !important;
-            color: #1e293b !important;
+            color: #202124 !important;
         }
     
         /* Global Light Typography */
@@ -1377,7 +1380,7 @@ def inject_dashboard_styles(is_dark=False):
         /* Authentic Google Search Console Scorecards */
         /* Authentic Looker Studio & Stripe Enterprise Scorecards */
         .gsc-tile-wrapper {
-            border: 1px solid #e2e8f0 !important;
+            border: 1px solid #dadce0 !important;
             border-radius: 10px !important;
             overflow: hidden;
             margin-bottom: 12px;
@@ -1388,7 +1391,7 @@ def inject_dashboard_styles(is_dark=False):
         .gsc-tile-wrapper:hover {
             transform: translateY(-2px);
             box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.08), 0 2px 4px -2px rgba(0, 0, 0, 0.05) !important;
-            border-color: #cbd5e1 !important;
+            border-color: #dadce0 !important;
         }
         .gsc-scorecard-card {
             padding: 14px 18px 12px 18px;
@@ -1401,28 +1404,28 @@ def inject_dashboard_styles(is_dark=False):
             transition: all 0.2s ease;
         }
         .gsc-card-clicks-on {
-            background: #f8fbff !important;
-            border-color: #bfdbfe !important;
+            background: #ffffff !important;
+            border-color: #dadce0 !important;
             border-top: none !important;
         }
         .gsc-card-imps-on {
-            background: #faf5ff !important;
-            border-color: #e9d5ff !important;
+            background: #ffffff !important;
+            border-color: #dadce0 !important;
             border-top: none !important;
         }
         .gsc-card-ctr-on {
-            background: #f0fdfa !important;
-            border-color: #99f6e4 !important;
+            background: #ffffff !important;
+            border-color: #dadce0 !important;
             border-top: none !important;
         }
         .gsc-card-pos-on {
-            background: #fffbeb !important;
-            border-color: #fde68a !important;
+            background: #ffffff !important;
+            border-color: #dadce0 !important;
             border-top: none !important;
         }
         .gsc-card-off {
-            background: #fafafa !important;
-            color: #94a3b8 !important;
+            background: #ffffff !important;
+            color: #5f6368 !important;
             opacity: 0.65;
             border-top: none !important;
         }
@@ -1457,7 +1460,7 @@ def inject_dashboard_styles(is_dark=False):
             display: flex;
             align-items: center;
             gap: 6px;
-            color: #64748b !important;
+            color: #5f6368 !important;
         }
         .gsc-card-val-big {
             font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
@@ -1465,7 +1468,7 @@ def inject_dashboard_styles(is_dark=False):
             font-weight: 700 !important;
             line-height: 1.2 !important;
             margin-top: 8px !important;
-            color: #0f172a !important;
+            color: #202124 !important;
             letter-spacing: -0.5px !important;
             white-space: nowrap !important;
             overflow: visible !important;
@@ -1478,7 +1481,7 @@ def inject_dashboard_styles(is_dark=False):
             align-items: center;
             justify-content: space-between;
             margin-top: 4px;
-            color: #64748b !important;
+            color: #5f6368 !important;
         }
         .gsc-card-val-comp {
             font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
@@ -1486,15 +1489,15 @@ def inject_dashboard_styles(is_dark=False):
             font-weight: 600 !important;
             line-height: 1.15 !important;
             margin-top: 8px !important;
-            color: #64748b !important;
+            color: #5f6368 !important;
         }
         .gsc-card-info-icon {
             position: absolute;
             bottom: 12px;
             right: 14px;
             font-size: 11px;
-            color: #94a3b8 !important;
-            border: 1px solid #e2e8f0 !important;
+            color: #5f6368 !important;
+            border: 1px solid #dadce0 !important;
             border-radius: 50%;
             width: 16px;
             height: 16px;
@@ -1536,9 +1539,9 @@ def inject_dashboard_styles(is_dark=False):
             display: inline-flex !important;
             align-items: center !important;
             gap: 2px !important;
-            background: #f1f5f9 !important;
+            background: #f1f3f4 !important;
             color: #475569 !important;
-            border: 1px solid #e2e8f0 !important;
+            border: 1px solid #dadce0 !important;
             border-radius: 12px !important;
             padding: 2px 7px !important;
             font-size: 11px !important;
@@ -1586,7 +1589,7 @@ def inject_dashboard_styles(is_dark=False):
             background: #ffffff !important;
             color: #1a73e8 !important;
             border: 1px solid #dadce0 !important;
-            border-radius: 6px !important;
+            border-radius: 8px !important;
             font-weight: 500 !important;
             font-size: 13px !important;
             padding: 6px 16px !important;
@@ -1695,13 +1698,13 @@ def inject_dashboard_styles(is_dark=False):
         /* Dataframes */
         [data-testid="stDataFrame"] {
             border: 1px solid #dadce0 !important;
-            border-radius: 6px !important;
+            border-radius: 8px !important;
             background: #ffffff !important;
         }
         
         /* Expander & Sidebar Accordions (Light Mode) */
         div[data-testid="stExpander"] details {
-            border: 1px solid #e2e8f0 !important;
+            border: 1px solid #dadce0 !important;
             border-radius: 8px !important;
             background: #ffffff !important;
             box-shadow: 0 1px 2px rgba(0,0,0,0.03) !important;
@@ -1713,32 +1716,32 @@ def inject_dashboard_styles(is_dark=False):
         }
         div[data-testid="stExpander"] details summary p,
         div[data-testid="stExpander"] details summary span {
-            color: #1e293b !important;
+            color: #202124 !important;
             font-weight: 600 !important;
         }
         div[data-testid="stExpander"] details summary svg {
-            fill: #64748b !important;
+            fill: #5f6368 !important;
         }
         section[data-testid="stSidebar"] div[data-testid="stExpander"] details {
-            border: 1px solid #e2e8f0 !important;
+            border: none !important;
             border-radius: 8px !important;
-            background: #ffffff !important;
+            background: transparent !important;
             margin-bottom: 5px !important;
         }
         section[data-testid="stSidebar"] div[data-testid="stExpander"] details summary {
-            background: #f8fafc !important;
+            background: transparent !important;
             border-radius: 8px !important;
             padding: 8px 12px !important;
-            font-size: 12.5px !important;
-            font-weight: 700 !important;
-            color: #1e293b !important;
+            font-size: 13px !important;
+            font-weight: 500 !important;
+            color: #5f6368 !important;
         }
         section[data-testid="stSidebar"] div[data-testid="stExpander"] details summary:hover {
-            background: #f1f5f9 !important;
-            color: #1a73e8 !important;
+            background: #f1f3f4 !important;
+            color: #202124 !important;
         }
         section[data-testid="stSidebar"] div[data-testid="stExpander"] details summary svg {
-            fill: #64748b !important;
+            fill: #5f6368 !important;
         }
         section[data-testid="stSidebar"] div[data-testid="stExpander"] details div[data-testid="stExpanderDetails"] {
             padding: 4px 6px !important;
@@ -1746,21 +1749,21 @@ def inject_dashboard_styles(is_dark=False):
         section[data-testid="stSidebar"] div[data-testid="stExpander"] details div[data-testid="stExpanderDetails"] .stButton > button {
             text-align: left !important;
             justify-content: flex-start !important;
-            font-size: 12.5px !important;
+            font-size: 14px !important;
             padding: 6px 10px !important;
             border-radius: 6px !important;
-            font-weight: 500 !important;
+            font-weight: 400 !important;
             margin: 2px 0 !important;
             width: 100% !important;
             background: transparent !important;
             border: 1px solid transparent !important;
-            color: #334155 !important;
+            color: #202124 !important;
             box-shadow: none !important;
         }
         section[data-testid="stSidebar"] div[data-testid="stExpander"] details div[data-testid="stExpanderDetails"] .stButton > button:hover {
-            background: #f1f5f9 !important;
+            background: #f1f3f4 !important;
             color: #1a73e8 !important;
-            border-color: #e2e8f0 !important;
+            border-color: #dadce0 !important;
         }
         section[data-testid="stSidebar"] div[data-testid="stExpander"] details div[data-testid="stExpanderDetails"] .stButton > button[kind="primary"],
         section[data-testid="stSidebar"] div[data-testid="stExpander"] details div[data-testid="stExpanderDetails"] .stButton > button[data-testid="baseButton-primary"] {
@@ -2416,11 +2419,11 @@ def render_auth_page(auth_url=None, is_dark=False):
     <style>
     /* 1. Global Viewport & Dot-Grid Canvas */
     html, body, [data-testid="stAppViewContainer"], .main, .stApp {
-        background-color: #f8fafc !important;
-        background-image: radial-gradient(#cbd5e1 1.25px, transparent 1.25px) !important;
+        background-color: #ffffff !important;
+        background-image: none !important;
         background-size: 24px 24px !important;
         min-height: 100vh !important;
-        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+        font-family: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
     }
 
     /* 2. Hide ALL Streamlit Native Chrome, Header & Sidebar when in Auth View */
@@ -2458,7 +2461,7 @@ def render_auth_page(auth_url=None, is_dark=False):
         justify-content: space-between !important;
         padding: 13px 40px !important;
         background: #ffffff !important;
-        border-bottom: 1px solid #e2e8f0 !important;
+        border-bottom: 1px solid #dadce0 !important;
         width: 100vw !important;
         margin-left: calc(-50vw + 50%) !important;
         margin-right: calc(-50vw + 50%) !important;
@@ -2477,7 +2480,7 @@ def render_auth_page(auth_url=None, is_dark=False):
     div[data-testid="stVerticalBlockBorderWrapper"]:has(.st-key-auth_main_card),
     .st-key-auth_main_card[data-testid="stVerticalBlockBorderWrapper"] {
         background: #ffffff !important;
-        border: 1px solid #e2e8f0 !important;
+        border: 1px solid #dadce0 !important;
         border-radius: 20px !important;
         box-shadow: 0 20px 40px -15px rgba(15, 23, 42, 0.05) !important;
         padding: 0 0 24px 0 !important;
@@ -2490,7 +2493,7 @@ def render_auth_page(auth_url=None, is_dark=False):
     .auth-top-accent {
         height: 4px !important;
         width: 100% !important;
-        background: linear-gradient(90deg, #06b6d4 0%, #3b82f6 100%) !important;
+        background: linear-gradient(90deg, #4285f4 0%, #1a73e8 100%) !important;
         margin: 0 !important;
     }
 
@@ -2521,8 +2524,8 @@ def render_auth_page(auth_url=None, is_dark=False):
         top: 50%;
         transform: translateY(-50%);
         background: #f1f5f9;
-        color: #64748b;
-        border: 1px solid #e2e8f0;
+        color: #5f6368;
+        border: 1px solid #dadce0;
         border-radius: 4px;
         padding: 1px 6px;
         font-size: 9.5px;
@@ -2536,15 +2539,15 @@ def render_auth_page(auth_url=None, is_dark=False):
         padding-right: 54px !important;
         height: 44px !important;
         border-radius: 10px !important;
-        border: 1px solid #e2e8f0 !important;
+        border: 1px solid #dadce0 !important;
         font-size: 13.5px !important;
         background: #ffffff !important;
-        color: #0f172a !important;
+        color: #202124 !important;
         box-shadow: none !important;
     }
     .st-key-auth_login_email_input input:focus {
-        border-color: #3b82f6 !important;
-        box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.15) !important;
+        border-color: #1a73e8 !important;
+        box-shadow: 0 0 0 2px rgba(26, 115, 232, 0.15) !important;
     }
 
     /* Primary Google Sign-In Button */
@@ -2553,7 +2556,7 @@ def render_auth_page(auth_url=None, is_dark=False):
     }
     .st-key-btn_auth_google_login button {
         background-color: #ffffff !important;
-        color: #1e293b !important;
+        color: #202124 !important;
         border: 1px solid #cbd5e1 !important;
         box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
         font-weight: 600 !important;
@@ -2567,7 +2570,7 @@ def render_auth_page(auth_url=None, is_dark=False):
         justify-content: center !important;
     }
     .st-key-btn_auth_google_login button:hover {
-        background-color: #f8fafc !important;
+        background-color: #ffffff !important;
         border-color: #94a3b8 !important;
         box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08) !important;
     }
@@ -2588,28 +2591,28 @@ def render_auth_page(auth_url=None, is_dark=False):
         margin: 0 32px 14px 32px !important;
     }
     .st-key-btn_auth_demo_explore button {
-        background-color: #fffbeb !important;
-        color: #b45309 !important;
-        border: 1px solid #fde68a !important;
-        box-shadow: 0 1px 3px rgba(245, 158, 11, 0.08) !important;
-        font-weight: 700 !important;
+        background-color: #ffffff !important;
+        color: #1a73e8 !important;
+        border: 1px solid #dadce0 !important;
+        box-shadow: 0 1px 3px rgba(60, 64, 67, 0.1) !important;
+        font-weight: 500 !important;
         font-size: 14px !important;
         height: 44px !important;
-        border-radius: 10px !important;
+        border-radius: 8px !important;
         width: 100% !important;
         transition: all 0.2s ease !important;
     }
     .st-key-btn_auth_demo_explore button:hover {
-        background-color: #fef3c7 !important;
-        border-color: #fcd34d !important;
-        color: #92400e !important;
-        box-shadow: 0 2px 6px rgba(245, 158, 11, 0.15) !important;
+        background-color: #f1f3f4 !important;
+        border-color: #bdc1c6 !important;
+        color: #1765cc !important;
+        box-shadow: 0 2px 6px rgba(60, 64, 67, 0.1) !important;
     }
 
     /* Sleek Expanders matching Stitch Mockup */
     .st-key-auth_center_stage [data-testid="stExpander"] {
         background: #ffffff !important;
-        border: 1px solid #e2e8f0 !important;
+        border: 1px solid #dadce0 !important;
         border-radius: 14px !important;
         box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03) !important;
         margin-bottom: 12px !important;
@@ -2621,23 +2624,23 @@ def render_auth_page(auth_url=None, is_dark=False):
         border-radius: 14px !important;
         font-size: 13.5px !important;
         font-weight: 600 !important;
-        color: #1e293b !important;
+        color: #202124 !important;
         cursor: pointer !important;
     }
     .st-key-auth_center_stage [data-testid="stExpander"] details summary:hover {
-        background: #f8fafc !important;
+        background: #ffffff !important;
     }
     .st-key-auth_center_stage [data-testid="stExpander"] summary [data-testid="stExpanderSummaryIcon"] {
         width: 26px !important;
         height: 26px !important;
         min-width: 26px !important;
-        background: #eff6ff !important;
-        border: 1px solid #dbeafe !important;
+        background: #e8f0fe !important;
+        border: 1px solid #d2e3fc !important;
         border-radius: 50% !important;
         display: inline-flex !important;
         align-items: center !important;
         justify-content: center !important;
-        color: #2563eb !important;
+        color: #1a73e8 !important;
         margin-right: 12px !important;
     }
 
@@ -2647,10 +2650,10 @@ def render_auth_page(auth_url=None, is_dark=False):
         align-items: center !important;
         justify-content: space-between !important;
         padding: 16px 40px !important;
-        border-top: 1px solid #e2e8f0 !important;
+        border-top: 1px solid #dadce0 !important;
         margin-top: 40px !important;
         font-size: 11.5px !important;
-        color: #64748b !important;
+        color: #5f6368 !important;
         flex-wrap: wrap !important;
         gap: 12px !important;
         width: 100vw !important;
@@ -2665,17 +2668,17 @@ def render_auth_page(auth_url=None, is_dark=False):
     _render_safe_html("""
     <div class="auth-top-nav">
         <div style="display: flex; align-items: center; gap: 10px;">
-            <div style="width: 30px; height: 30px; background: #2563eb; border-radius: 8px; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 6px rgba(37,99,235,0.3);">
+            <div style="width: 30px; height: 30px; background: #1a73e8; border-radius: 8px; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 6px rgba(26,115,232,0.3);">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="white">
                     <path d="M12 4L3 20h18L12 4z"/>
                 </svg>
             </div>
-            <span style="font-weight: 800; font-size: 16px; letter-spacing: -0.3px; color: #0f172a;">
-                RANK<span style="color: #2563eb;">SEO</span>
+            <span style="font-weight: 800; font-size: 16px; letter-spacing: -0.3px; color: #202124;">
+                RANK<span style="color: #1a73e8;">SEO</span>
             </span>
             <span style="color: #cbd5e1; margin: 0 4px; font-weight: 300;">/</span>
-            <span style="display: inline-flex; align-items: center; gap: 6px; background: #eff6ff; color: #1e40af; border: 1px solid #dbeafe; padding: 2.5px 10px; border-radius: 9999px; font-size: 11.5px; font-weight: 600;">
-                <span style="width: 6px; height: 6px; background: #2563eb; border-radius: 50%;"></span>
+            <span style="display: inline-flex; align-items: center; gap: 6px; background: #e8f0fe; color: #1e40af; border: 1px solid #d2e3fc; padding: 2.5px 10px; border-radius: 9999px; font-size: 11.5px; font-weight: 600;">
+                <span style="width: 6px; height: 6px; background: #1a73e8; border-radius: 50%;"></span>
                 Enterprise Suite v2.4
             </span>
         </div>
@@ -2715,14 +2718,14 @@ def render_auth_page(auth_url=None, is_dark=False):
                         <path fill="#34A853" d="M43.6 20.1H42V20H24v8h11.3c-.9 2.7-2.6 4.9-4.9 6.5l6.4 5.3c4.7-4.4 7.6-10.8 7.6-18.7 0-1.3-.1-2.6-.4-3.9z"/>
                     </svg>
                 </div>
-                <div style="font-size: 24px; font-weight: 800; color: #0f172a; letter-spacing: -0.5px; margin-bottom: 8px;">
+                <div style="font-size: 24px; font-weight: 800; color: #202124; letter-spacing: -0.5px; margin-bottom: 8px;">
                     Google Search Console Enterprise Suite
                 </div>
-                <div style="font-size: 13.5px; color: #64748b; line-height: 1.5; margin-bottom: 20px; max-width: 440px; margin-left: auto; margin-right: auto;">
+                <div style="font-size: 13.5px; color: #5f6368; line-height: 1.5; margin-bottom: 20px; max-width: 440px; margin-left: auto; margin-right: auto;">
                     Connect your Google account to access real-time SEO analytics, indexing automation, and keyword intelligence.
                 </div>
                 <div style="display: flex; justify-content: center; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 22px;">
-                    <span style="background: #eff6ff; color: #2563eb; border: 1px solid #dbeafe; padding: 4px 12px; border-radius: 9999px; font-size: 11.5px; font-weight: 600; display: inline-flex; align-items: center; gap: 5px;">
+                    <span style="background: #e8f0fe; color: #1a73e8; border: 1px solid #d2e3fc; padding: 4px 12px; border-radius: 9999px; font-size: 11.5px; font-weight: 600; display: inline-flex; align-items: center; gap: 5px;">
                         ⚡ Real-Time Indexing
                     </span>
                     <span style="background: #faf5ff; color: #7c3aed; border: 1px solid #f3e8ff; padding: 4px 12px; border-radius: 9999px; font-size: 11.5px; font-weight: 600; display: inline-flex; align-items: center; gap: 5px;">
@@ -3069,9 +3072,8 @@ def render_sidebar(cfg=None, auth_url=None, is_dark=False, live_site_users=0, ac
             
             if is_active:
                 st.markdown(f"""
-                <div style="background:{'rgba(56, 189, 248, 0.16)' if is_dark else '#e8f0fe'}; border-radius:0 20px 20px 0; padding:7px 14px; margin:2px 0; display:flex; align-items:center; justify-content:space-between; border-left:3px solid {'#38bdf8' if is_dark else '#1a73e8'};">
-                    <span style="font-weight:600; font-size:13px; color:{'#38bdf8' if is_dark else '#1a73e8'}; font-family:'Roboto', 'Google Sans', sans-serif;">{full_label}</span>
-                    <span style="font-size:10px; color:{'#38bdf8' if is_dark else '#1a73e8'};">●</span>
+                <div style="background:{'rgba(56, 189, 248, 0.16)' if is_dark else '#e8f0fe'}; border-radius:0 20px 20px 0; padding:10px 16px 10px 24px; margin:2px 0; display:flex; align-items:center; justify-content:space-between;">
+                    <span style="font-weight:500; font-size:14px; color:{'#38bdf8' if is_dark else '#1a73e8'}; font-family:'Roboto', 'Google Sans', sans-serif;">{full_label}</span>
                 </div>
                 """, unsafe_allow_html=True)
             else:
@@ -3256,7 +3258,7 @@ def render_sidebar(cfg=None, auth_url=None, is_dark=False, live_site_users=0, ac
             side_val3 = "#9334e6"
 
         st.markdown(f"""
-        <div style="background:{side_card_bg}; border:{side_card_border}; border-radius:10px; padding:12px 14px; margin-top:16px; box-shadow: 0 1px 3px rgba(60,64,67,0.08);">
+        <div style="background:{side_card_bg}; border:{side_card_border}; border-radius:8px; padding:12px 14px; margin-top:16px; box-shadow: 0 1px 3px rgba(60,64,67,0.08);">
             <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:8px;">
                 <div style="display:flex; align-items:center; gap:8px;">
                     <span class="gsc-pulse-dot"></span>
@@ -3402,16 +3404,16 @@ def render_empty_state_action(feature_title: str = "this report"):
     is_http_only = eff_site.startswith("http://")
     
     notice_http = (
-        f'<div style="margin-top:6px; color:#fbbf24; font-size:12px;">'
+        f'<div style="margin-top:6px; color:#b06000; font-size:12px;">'
         f'⚠️ <b>Notice:</b> You selected an unencrypted <code>http://</code> property. If your website has migrated to <b>HTTPS</b>, Google Search Console stores all clicks and impressions under the <code>https://</code> or <code>sc-domain:</code> property.'
         f'</div>'
     ) if is_http_only else ''
 
     _render_safe_html(f"""
-    <div style="background:rgba(30, 41, 59, 0.45); border:1px solid rgba(56, 189, 248, 0.25); border-radius:12px; padding:22px 18px; margin:16px 0 20px 0; text-align:center;">
+    <div style="background:#ffffff; border:1px solid #dadce0; border-radius:8px; padding:22px 18px; margin:16px 0 20px 0; text-align:center;">
         <div style="font-size:28px; margin-bottom:6px;">📊</div>
-        <div style="font-size:16px; font-weight:700; color:#f8fafc;">No Search Performance Data Loaded for <span style="color:#38bdf8; font-family:'JetBrains Mono',monospace;">{eff_site}</span></div>
-        <div style="font-size:12.5px; color:#94a3b8; max-width:580px; margin:6px auto 14px auto; line-height:1.5;">
+        <div style="font-size:16px; font-weight:700; color:#202124;">No Search Performance Data Loaded for <span style="color:#1a73e8; font-family:'Roboto', 'Google Sans', Arial, sans-serif;">{eff_site}</span></div>
+        <div style="font-size:12.5px; color:#5f6368; max-width:580px; margin:6px auto 14px auto; line-height:1.5;">
             {notice_http}
             <div style="margin-top:4px;">Click below to query Google Search Console API live, or select your HTTPS / Domain property in the sidebar.</div>
         </div>
@@ -3618,7 +3620,7 @@ def render_paginated_table(
         with p_info:
             row_info = f"Showing {start_idx + 1:,}–{end_idx:,} of {total_rows:,} rows (Page {current_page} of {total_pages})" if total_rows > 0 else "0 rows found"
             st.markdown(
-                f"<div style='text-align:center; font-size:12.5px; color:#94a3b8; padding-top:6px; font-weight:500;'>{row_info}</div>",
+                f"<div style='text-align:center; font-size:12.5px; color:#5f6368; padding-top:6px; font-weight:500;'>{row_info}</div>",
                 unsafe_allow_html=True
             )
         with p_next:
@@ -3648,8 +3650,8 @@ def render_back_to_overview(module_name: str):
             st.query_params['view'] = "overview"
             st.rerun()
     with b_crumb:
-        crumb_bg = "rgba(56, 189, 248, 0.1)" if is_dark else "#f1f5f9"
-        crumb_border = "1px solid rgba(56, 189, 248, 0.25)" if is_dark else "1px solid #cbd5e1"
+        crumb_bg = "rgba(56, 189, 248, 0.1)" if is_dark else "#f8f9fa"
+        crumb_border = "1px solid rgba(56, 189, 248, 0.25)" if is_dark else "1px solid #dadce0"
         crumb_text = "#38bdf8" if is_dark else "#1a73e8"
         st.markdown(f"""
         <div style="background:{crumb_bg}; border:{crumb_border}; border-radius:8px; padding:6px 12px; font-size:12px; color:{crumb_text}; font-weight:600; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
@@ -3688,7 +3690,7 @@ def render_gsc_top_bar(site_label: str, is_dark_mode: bool, live_users: int, act
                     <path fill="#FBBC05" d="M24 43.2c5.3 0 10.1-1.8 13.8-4.9l-6.4-5.3c-2.1 1.4-4.6 2.2-7.4 2.2-5.3 0-9.7-3.6-11.3-8.5l-6.6 5.1C9.5 38.3 16.2 43.2 24 43.2z"/>
                     <path fill="#34A853" d="M43.6 20.1H42V20H24v8h11.3c-.9 2.7-2.6 4.9-4.9 6.5l6.4 5.3c4.7-4.4 7.6-10.8 7.6-18.7 0-1.3-.1-2.6-.4-3.9z"/>
                 </svg>
-                <div style="font-family:'Google Sans', 'Roboto', Arial, sans-serif; font-size:18px; font-weight:400; color:{'#e8eaed' if is_dark_mode else '#5f6368'}; letter-spacing:-0.2px; white-space:nowrap;">
+                <div style="font-family:'Roboto', 'Google Sans', Arial, sans-serif; font-size:18px; font-weight:400; color:{'#e8eaed' if is_dark_mode else '#5f6368'}; letter-spacing:-0.2px; white-space:nowrap;">
                     Google Search Console
                 </div>
             </a>
@@ -3741,8 +3743,8 @@ def render_gsc_top_bar(site_label: str, is_dark_mode: bool, live_users: int, act
                 with st.popover("👤 Account", use_container_width=True):
                     st.markdown(f"""
                     <div style="padding:2px 0 4px 0;">
-                        <div style="font-size:10px; color:{'#94a3b8' if is_dark_mode else '#5f6368'}; font-weight:700; text-transform:uppercase; letter-spacing:0.5px;">SIGNED IN AS</div>
-                        <div style="font-size:12px; font-weight:700; color:{'#38bdf8' if is_dark_mode else '#1a73e8'}; word-break:break-all; font-family:'JetBrains Mono',monospace; margin-top:2px;">
+                        <div style="font-size:11px; color:{'#94a3b8' if is_dark_mode else '#5f6368'}; font-weight:700; text-transform:uppercase; letter-spacing:0.5px;">SIGNED IN AS</div>
+                        <div style="font-size:12px; font-weight:700; color:{'#38bdf8' if is_dark_mode else '#1a73e8'}; word-break:break-all; font-family:'Roboto', 'Google Sans', Arial, sans-serif; margin-top:2px;">
                             {user_mail}
                         </div>
                         <div style="font-size:10.5px; color:{'#34d399' if is_dark_mode else '#137333'}; margin-top:2px;">
@@ -3840,15 +3842,16 @@ def render_dashboard_hub(effective_site: str, start_str: str, end_str: str, peri
     """
     # 1. Hero Section
     theme_title_grad = "linear-gradient(90deg, #38bdf8, #818cf8)" if is_dark else "linear-gradient(90deg, #1a73e8, #4285f4)"
+    hero_title_style = f"background:{theme_title_grad}; -webkit-background-clip:text; -webkit-text-fill-color:transparent;" if is_dark else "color:#202124;"
     hero_bg = "rgba(15, 23, 42, 0.65)" if is_dark else "#ffffff"
-    hero_border = "1px solid rgba(56, 189, 248, 0.2)" if is_dark else "1px solid #e2e8f0"
+    hero_border = "1px solid rgba(56, 189, 248, 0.2)" if is_dark else "1px solid #dadce0"
     hero_text_sub = "#94a3b8" if is_dark else "#5f6368"
     
     st.markdown(f"""
-    <div style="background:{hero_bg}; border:{hero_border}; border-radius:14px; padding:20px 24px; margin-bottom:18px; box-shadow:0 4px 16px rgba(0,0,0,{'0.2' if is_dark else '0.04'});">
+    <div style="background:{hero_bg}; border:{hero_border}; border-radius:8px; padding:20px 24px; margin-bottom:18px; box-shadow:0 4px 16px rgba(0,0,0,{'0.2' if is_dark else '0.04'});">
         <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
             <div>
-                <div style="font-size:22px; font-weight:800; background:{theme_title_grad}; -webkit-background-clip:text; -webkit-text-fill-color:transparent; letter-spacing:-0.4px;">
+                <div style="font-size:22px; font-weight:400; {hero_title_style} letter-spacing:-0.4px;">
                     🚀 Enterprise SEO Command Center
                 </div>
                 <div style="font-size:13px; color:{hero_text_sub}; margin-top:4px;">
@@ -3878,34 +3881,34 @@ def render_dashboard_hub(effective_site: str, start_str: str, end_str: str, peri
 
         c1, c2, c3, c4, c5 = st.columns([1.5, 1.5, 1.5, 1.5, 2.2])
         card_bg = "rgba(30, 41, 59, 0.6)" if is_dark else "#ffffff"
-        card_border = "1px solid rgba(56, 189, 248, 0.25)" if is_dark else "1px solid #e2e8f0"
+        card_border = "1px solid rgba(56, 189, 248, 0.25)" if is_dark else "1px solid #dadce0"
         
         with c1:
             st.markdown(f"""
-            <div style="background:{card_bg}; border:{card_border}; border-top:3px solid #38bdf8; border-radius:10px; padding:12px 14px; text-align:center;">
+            <div style="background:{card_bg}; border:{card_border}; border-top:3px solid #1a73e8; border-radius:8px; padding:12px 14px; text-align:center;">
                 <div style="font-size:11px; font-weight:700; color:{'#94a3b8' if is_dark else '#5f6368'}; text-transform:uppercase;">Clicks</div>
-                <div style="font-size:22px; font-weight:800; color:{'#38bdf8' if is_dark else '#1a73e8'}; white-space:nowrap;">{fmt_kpi(tot_clicks)}</div>
+                <div style="font-size:22px; font-weight:400; color:{'#38bdf8' if is_dark else '#1a73e8'}; white-space:nowrap;">{fmt_kpi(tot_clicks)}</div>
             </div>
             """, unsafe_allow_html=True)
         with c2:
             st.markdown(f"""
-            <div style="background:{card_bg}; border:{card_border}; border-top:3px solid #a855f7; border-radius:10px; padding:12px 14px; text-align:center;">
+            <div style="background:{card_bg}; border:{card_border}; border-top:3px solid #9334e6; border-radius:8px; padding:12px 14px; text-align:center;">
                 <div style="font-size:11px; font-weight:700; color:{'#94a3b8' if is_dark else '#5f6368'}; text-transform:uppercase;">Impressions</div>
-                <div style="font-size:22px; font-weight:800; color:{'#c084fc' if is_dark else '#9334e6'}; white-space:nowrap;">{fmt_kpi(tot_imp)}</div>
+                <div style="font-size:22px; font-weight:400; color:{'#c084fc' if is_dark else '#9334e6'}; white-space:nowrap;">{fmt_kpi(tot_imp)}</div>
             </div>
             """, unsafe_allow_html=True)
         with c3:
             st.markdown(f"""
-            <div style="background:{card_bg}; border:{card_border}; border-top:3px solid #10b981; border-radius:10px; padding:12px 14px; text-align:center;">
+            <div style="background:{card_bg}; border:{card_border}; border-top:3px solid #137333; border-radius:8px; padding:12px 14px; text-align:center;">
                 <div style="font-size:11px; font-weight:700; color:{'#94a3b8' if is_dark else '#5f6368'}; text-transform:uppercase;">Avg CTR</div>
-                <div style="font-size:22px; font-weight:800; color:{'#34d399' if is_dark else '#137333'}; white-space:nowrap;">{avg_ctr:.1f}%</div>
+                <div style="font-size:22px; font-weight:400; color:{'#34d399' if is_dark else '#137333'}; white-space:nowrap;">{avg_ctr:.1f}%</div>
             </div>
             """, unsafe_allow_html=True)
         with c4:
             st.markdown(f"""
-            <div style="background:{card_bg}; border:{card_border}; border-top:3px solid #f59e0b; border-radius:10px; padding:12px 14px; text-align:center;">
+            <div style="background:{card_bg}; border:{card_border}; border-top:3px solid #e37400; border-radius:8px; padding:12px 14px; text-align:center;">
                 <div style="font-size:11px; font-weight:700; color:{'#94a3b8' if is_dark else '#5f6368'}; text-transform:uppercase;">Avg Position</div>
-                <div style="font-size:22px; font-weight:800; color:{'#fbbf24' if is_dark else '#e37400'}; white-space:nowrap;">{avg_pos:.1f}</div>
+                <div style="font-size:22px; font-weight:400; color:{'#fbbf24' if is_dark else '#e37400'}; white-space:nowrap;">{avg_pos:.1f}</div>
             </div>
             """, unsafe_allow_html=True)
         with c5:
@@ -4487,13 +4490,13 @@ elif page in ["📈 Performance", "📊 Overview"]:
         border-radius: 8px 8px 0 0 !important;
     }}
     .gsc-card-clicks-on {{
-        background: {'#1a73e8' if not is_dark else 'linear-gradient(180deg, #1a73e8 0%, rgba(15,23,42,0.95) 100%)'} !important;
-        border: 1px solid {'#1a73e8' if not is_dark else 'rgba(56,189,248,0.4)'} !important;
+        background: {'#ffffff' if not is_dark else 'linear-gradient(180deg, #1a73e8 0%, rgba(15,23,42,0.95) 100%)'} !important;
+        border: 1px solid {'#dadce0' if not is_dark else 'rgba(56,189,248,0.4)'} !important;
         border-top: none !important;
         border-radius: 0 0 8px 8px !important;
     }}
     .gsc-card-clicks-on .gsc-card-val-big {{
-        color: #ffffff !important;
+        color: {'#202124' if not is_dark else '#ffffff'} !important;
     }}
     
     /* Card 2: Total impressions */
@@ -4510,13 +4513,13 @@ elif page in ["📈 Performance", "📊 Overview"]:
         border-radius: 8px 8px 0 0 !important;
     }}
     .gsc-card-imps-on {{
-        background: {'#5c6bc0' if not is_dark else 'linear-gradient(180deg, #5c6bc0 0%, rgba(15,23,42,0.95) 100%)'} !important;
-        border: 1px solid {'#5c6bc0' if not is_dark else 'rgba(168,85,247,0.4)'} !important;
+        background: {'#ffffff' if not is_dark else 'linear-gradient(180deg, #5c6bc0 0%, rgba(15,23,42,0.95) 100%)'} !important;
+        border: 1px solid {'#dadce0' if not is_dark else 'rgba(168,85,247,0.4)'} !important;
         border-top: none !important;
         border-radius: 0 0 8px 8px !important;
     }}
     .gsc-card-imps-on .gsc-card-val-big {{
-        color: #ffffff !important;
+        color: {'#202124' if not is_dark else '#ffffff'} !important;
     }}
     
     /* Card 3: Average CTR */
@@ -4533,13 +4536,13 @@ elif page in ["📈 Performance", "📊 Overview"]:
         border-radius: 8px 8px 0 0 !important;
     }}
     .gsc-card-ctr-on {{
-        background: {'#00897b' if not is_dark else 'linear-gradient(180deg, #00897b 0%, rgba(15,23,42,0.95) 100%)'} !important;
-        border: 1px solid {'#00897b' if not is_dark else 'rgba(20,184,166,0.4)'} !important;
+        background: {'#ffffff' if not is_dark else 'linear-gradient(180deg, #00897b 0%, rgba(15,23,42,0.95) 100%)'} !important;
+        border: 1px solid {'#dadce0' if not is_dark else 'rgba(20,184,166,0.4)'} !important;
         border-top: none !important;
         border-radius: 0 0 8px 8px !important;
     }}
     .gsc-card-ctr-on .gsc-card-val-big {{
-        color: #ffffff !important;
+        color: {'#202124' if not is_dark else '#ffffff'} !important;
     }}
     
     /* Card 4: Average position */
@@ -4556,13 +4559,13 @@ elif page in ["📈 Performance", "📊 Overview"]:
         border-radius: 8px 8px 0 0 !important;
     }}
     .gsc-card-pos-on {{
-        background: {'#e37400' if not is_dark else 'linear-gradient(180deg, #e37400 0%, rgba(15,23,42,0.95) 100%)'} !important;
-        border: 1px solid {'#e37400' if not is_dark else 'rgba(245,158,11,0.4)'} !important;
+        background: {'#ffffff' if not is_dark else 'linear-gradient(180deg, #e37400 0%, rgba(15,23,42,0.95) 100%)'} !important;
+        border: 1px solid {'#dadce0' if not is_dark else 'rgba(245,158,11,0.4)'} !important;
         border-top: none !important;
         border-radius: 0 0 8px 8px !important;
     }}
     .gsc-card-pos-on .gsc-card-val-big {{
-        color: #ffffff !important;
+        color: {'#202124' if not is_dark else '#ffffff'} !important;
     }}
     
     /* Off cards */
@@ -4588,7 +4591,7 @@ elif page in ["📈 Performance", "📊 Overview"]:
     }}
     div[data-testid="stTabs"] button[role="tab"][aria-selected="true"] {{
         color: {'#38bdf8' if is_dark else '#1a73e8'} !important;
-        border-bottom: 3px solid {'#38bdf8' if is_dark else '#1a73e8'} !important;
+        border-bottom: 2px solid {'#38bdf8' if is_dark else '#1a73e8'} !important;
         font-weight: 600 !important;
     }}
     
@@ -4623,7 +4626,7 @@ elif page in ["📈 Performance", "📊 Overview"]:
             <div class="gsc-card-val-big" style="font-size:28px !important; font-weight:400 !important; font-family:'Google Sans', 'Roboto', Arial, sans-serif !important; line-height:1.15 !important; letter-spacing:-0.2px !important; margin-top:2px !important;">{fmt_gsc_num(total_clicks)}</div>
             <div style="display:flex; justify-content:space-between; align-items:center;">
                 <div class="gsc-card-trend-pill" style="white-space:nowrap !important;">{trend_clicks_html}</div>
-                <div style="color:{'#ffffff' if show_clicks else '#94a3b8'}; font-size:11px; border:1px solid {'rgba(255,255,255,0.4)' if show_clicks else '#dadce0'}; border-radius:50%; width:16px; height:16px; display:flex; align-items:center; justify-content:center; line-height:1;" title="Total organic clicks">?</div>
+                <div style="color:{'#ffffff' if show_clicks and is_dark else '#94a3b8' if is_dark else '#5f6368'}; font-size:11px; border:1px solid {'rgba(255,255,255,0.4)' if show_clicks and is_dark else '#dadce0'}; border-radius:50%; width:16px; height:16px; display:flex; align-items:center; justify-content:center; line-height:1;" title="Total organic clicks">?</div>
             </div>
         </div>
         """, unsafe_allow_html=True)
@@ -4642,7 +4645,7 @@ elif page in ["📈 Performance", "📊 Overview"]:
             <div class="gsc-card-val-big" style="font-size:28px !important; font-weight:400 !important; font-family:'Google Sans', 'Roboto', Arial, sans-serif !important; line-height:1.15 !important; letter-spacing:-0.2px !important; margin-top:2px !important;">{imps_disp}</div>
             <div style="display:flex; justify-content:space-between; align-items:center;">
                 <div class="gsc-card-trend-pill" style="white-space:nowrap !important;">{trend_imps_html}</div>
-                <div style="color:{'#ffffff' if show_impressions else '#94a3b8'}; font-size:11px; border:1px solid {'rgba(255,255,255,0.4)' if show_impressions else '#dadce0'}; border-radius:50%; width:16px; height:16px; display:flex; align-items:center; justify-content:center; line-height:1;" title="Total search impressions">?</div>
+                <div style="color:{'#ffffff' if show_impressions and is_dark else '#94a3b8' if is_dark else '#5f6368'}; font-size:11px; border:1px solid {'rgba(255,255,255,0.4)' if show_impressions and is_dark else '#dadce0'}; border-radius:50%; width:16px; height:16px; display:flex; align-items:center; justify-content:center; line-height:1;" title="Total search impressions">?</div>
             </div>
         </div>
         """, unsafe_allow_html=True)
@@ -4661,7 +4664,7 @@ elif page in ["📈 Performance", "📊 Overview"]:
             <div class="gsc-card-val-big" style="font-size:28px !important; font-weight:400 !important; font-family:'Google Sans', 'Roboto', Arial, sans-serif !important; line-height:1.15 !important; letter-spacing:-0.2px !important; margin-top:2px !important;">{avg_ctr or 0}%</div>
             <div style="display:flex; justify-content:space-between; align-items:center;">
                 <div class="gsc-card-trend-pill" style="white-space:nowrap !important;">{trend_ctr_html}</div>
-                <div style="color:{'#ffffff' if show_ctr else '#94a3b8'}; font-size:11px; border:1px solid {'rgba(255,255,255,0.4)' if show_ctr else '#dadce0'}; border-radius:50%; width:16px; height:16px; display:flex; align-items:center; justify-content:center; line-height:1;" title="Average Click-Through Rate">?</div>
+                <div style="color:{'#ffffff' if show_ctr and is_dark else '#94a3b8' if is_dark else '#5f6368'}; font-size:11px; border:1px solid {'rgba(255,255,255,0.4)' if show_ctr and is_dark else '#dadce0'}; border-radius:50%; width:16px; height:16px; display:flex; align-items:center; justify-content:center; line-height:1;" title="Average Click-Through Rate">?</div>
             </div>
         </div>
         """, unsafe_allow_html=True)
@@ -4680,7 +4683,7 @@ elif page in ["📈 Performance", "📊 Overview"]:
             <div class="gsc-card-val-big" style="font-size:28px !important; font-weight:400 !important; font-family:'Google Sans', 'Roboto', Arial, sans-serif !important; line-height:1.15 !important; letter-spacing:-0.2px !important; margin-top:2px !important;">{avg_pos or 0.0}</div>
             <div style="display:flex; justify-content:space-between; align-items:center;">
                 <div class="gsc-card-trend-pill" style="white-space:nowrap !important;">{trend_pos_html}</div>
-                <div style="color:{'#ffffff' if show_position else '#94a3b8'}; font-size:11px; border:1px solid {'rgba(255,255,255,0.4)' if show_position else '#dadce0'}; border-radius:50%; width:16px; height:16px; display:flex; align-items:center; justify-content:center; line-height:1;" title="Average ranking position">?</div>
+                <div style="color:{'#ffffff' if show_position and is_dark else '#94a3b8' if is_dark else '#5f6368'}; font-size:11px; border:1px solid {'rgba(255,255,255,0.4)' if show_position and is_dark else '#dadce0'}; border-radius:50%; width:16px; height:16px; display:flex; align-items:center; justify-content:center; line-height:1;" title="Average ranking position">?</div>
             </div>
         </div>
         """, unsafe_allow_html=True)
@@ -4864,7 +4867,7 @@ elif page in ["📈 Performance", "📊 Overview"]:
         fig.update_layout(
             paper_bgcolor='rgba(0,0,0,0)',
             plot_bgcolor=chart_bg,
-            font=dict(color=chart_font_color, family='Plus Jakarta Sans, sans-serif', size=11),
+            font=dict(color=chart_font_color, family='Roboto, sans-serif', size=11),
             hovermode='x unified',
             showlegend=is_portfolio_mode,
             legend=dict(orientation='h', yanchor='bottom', y=1.02, xanchor='right', x=1, font=dict(color=chart_legend_color)),
@@ -4884,9 +4887,9 @@ elif page in ["📈 Performance", "📊 Overview"]:
         )
         if use_secondary:
             if show_position:
-                fig.update_yaxes(title_text="Position", secondary_y=True, autorange="reversed", showgrid=False, tickfont=dict(color='#94a3b8'), title_font=dict(color='#94a3b8'))
+                fig.update_yaxes(title_text="Position", secondary_y=True, autorange="reversed", showgrid=False, tickfont=dict(color='#94a3b8' if is_dark else '#5f6368'), title_font=dict(color='#94a3b8' if is_dark else '#5f6368'))
             elif show_impressions:
-                fig.update_yaxes(title_text="Impressions", secondary_y=True, showgrid=False, rangemode='tozero', tickfont=dict(color='#94a3b8'), title_font=dict(color='#94a3b8'))
+                fig.update_yaxes(title_text="Impressions", secondary_y=True, showgrid=False, rangemode='tozero', tickfont=dict(color='#94a3b8' if is_dark else '#5f6368'), title_font=dict(color='#94a3b8' if is_dark else '#5f6368'))
 
         render_light_chart(fig)
     else:
@@ -5051,11 +5054,15 @@ elif page in ["📈 Performance", "📊 Overview"]:
         elif not df_active_tab.empty and 'query' not in df_active_tab.columns:
             st.info("💡 **Query breakdown is not available for this report type** (e.g. Google Discover and Google News do not disclose search query keywords per Google Search Console API specifications). Please switch to the **PAGES** or **COUNTRIES** tab.")
         else:
+            empty_bg = "rgba(15, 23, 42, 0.65)" if is_dark else "#f8f9fa"
+            empty_border = "rgba(56, 189, 248, 0.3)" if is_dark else "#dadce0"
+            empty_title = "#f8fafc" if is_dark else "#202124"
+            empty_sub = "#94a3b8" if is_dark else "#5f6368"
             st.markdown(f"""
-            <div style="background:rgba(15, 23, 42, 0.65); border:1px dashed rgba(56, 189, 248, 0.3); border-radius:10px; padding:24px 20px; text-align:center; margin:10px 0;">
+            <div style="background:{empty_bg}; border:1px dashed {empty_border}; border-radius:8px; padding:24px 20px; text-align:center; margin:10px 0;">
                 <div style="font-size:28px; margin-bottom:8px;">🔍</div>
-                <div style="font-size:15px; font-weight:700; color:#f8fafc;">No Query Telemetry Loaded for {pill_site_text}</div>
-                <div style="font-size:12.5px; color:#94a3b8; max-width:480px; margin:6px auto 16px auto; line-height:1.5;">
+                <div style="font-size:15px; font-weight:700; color:{empty_title};">No Query Telemetry Loaded for {pill_site_text}</div>
+                <div style="font-size:12.5px; color:{empty_sub}; max-width:480px; margin:6px auto 16px auto; line-height:1.5;">
                     Search Console has not returned any query records for this property in the selected date range ({period_label}), or live data has not been fetched yet.
                 </div>
             </div>
@@ -5196,7 +5203,8 @@ elif page in ["📈 Performance", "📊 Overview"]:
     with gsc_t_app:
         sa_col1, sa_col2 = st.columns([3, 1])
         with sa_col1:
-            st.markdown("<div style='font-size:13.5px; font-weight:700; color:#f8fafc; margin-bottom:4px;'>✨ Google Search Appearance Rich Results &amp; Features</div>", unsafe_allow_html=True)
+            sa_title = "#f8fafc" if is_dark else "#202124"
+            st.markdown(f"<div style='font-size:13.5px; font-weight:700; color:{sa_title}; margin-bottom:4px;'>✨ Google Search Appearance Rich Results &amp; Features</div>", unsafe_allow_html=True)
             st.caption("Track performance across Rich Snippets, Merchant Listings, Review Stars, Good Page Experience, Videos, and FAQ results.")
         with sa_col2:
             if st.button("⚡ Query Search Appearance API", key="btn_fetch_search_app", use_container_width=True, type="primary"):
@@ -5375,7 +5383,7 @@ elif page in ["🟢 Real-Time Active Users", "🟢 Real-Time Visitors"]:
     rt_col1, rt_col2, rt_col3, rt_col4 = st.columns(4)
     with rt_col1:
         st.markdown(f"""
-        <div style="background:{rt_c_bg}; border:{rt_c_border}; border-top:3px solid {rt_c1_bar}; border-radius:10px; padding:16px; {rt_c_shadow}">
+        <div style="background:{rt_c_bg}; border:{rt_c_border}; border-top:3px solid {rt_c1_bar}; border-radius:8px; padding:16px; {rt_c_shadow}">
             <div style="font-size:11px; font-weight:700; color:{rt_c1_title}; text-transform:uppercase; letter-spacing:0.8px; display:flex; align-items:center; gap:6px; margin-bottom:8px;">
                 <span class="gsc-pulse-dot"></span> ACTIVE USERS NOW
             </div>
@@ -5387,7 +5395,7 @@ elif page in ["🟢 Real-Time Active Users", "🟢 Real-Time Visitors"]:
 
     with rt_col2:
         st.markdown(f"""
-        <div style="background:{rt_c_bg}; border:{rt_c_border}; border-top:3px solid {rt_c2_bar}; border-radius:10px; padding:16px; {rt_c_shadow}">
+        <div style="background:{rt_c_bg}; border:{rt_c_border}; border-top:3px solid {rt_c2_bar}; border-radius:8px; padding:16px; {rt_c_shadow}">
             <div style="font-size:11px; font-weight:700; color:{rt_c2_title}; text-transform:uppercase; letter-spacing:0.8px; margin-bottom:8px;">
                 ⏱️ VISITORS LAST 30M
             </div>
@@ -5399,7 +5407,7 @@ elif page in ["🟢 Real-Time Active Users", "🟢 Real-Time Visitors"]:
 
     with rt_col3:
         st.markdown(f"""
-        <div style="background:{rt_c_bg}; border:{rt_c_border}; border-top:3px solid {rt_c3_bar}; border-radius:10px; padding:16px; {rt_c_shadow}">
+        <div style="background:{rt_c_bg}; border:{rt_c_border}; border-top:3px solid {rt_c3_bar}; border-radius:8px; padding:16px; {rt_c_shadow}">
             <div style="font-size:11px; font-weight:700; color:{rt_c3_title}; text-transform:uppercase; letter-spacing:0.8px; margin-bottom:8px;">
                 👥 DASHBOARD VIEWERS
             </div>
@@ -5411,7 +5419,7 @@ elif page in ["🟢 Real-Time Active Users", "🟢 Real-Time Visitors"]:
 
     with rt_col4:
         st.markdown(f"""
-        <div style="background:{rt_c_bg}; border:{rt_c_border}; border-top:3px solid {rt_c4_bar}; border-radius:10px; padding:16px; {rt_c_shadow}">
+        <div style="background:{rt_c_bg}; border:{rt_c_border}; border-top:3px solid {rt_c4_bar}; border-radius:8px; padding:16px; {rt_c_shadow}">
             <div style="font-size:11px; font-weight:700; color:{rt_c4_title}; text-transform:uppercase; letter-spacing:0.8px; margin-bottom:8px;">
                 ⚡ VIEWS / MINUTE
             </div>
@@ -5425,7 +5433,7 @@ elif page in ["🟢 Real-Time Active Users", "🟢 Real-Time Visitors"]:
 
     # 4. Real-time Activity Timeline (Users per Minute - Last 30 Minutes)
     st.markdown(f"""
-    <div style="background:{rt_box_bg}; border:{rt_box_border}; border-radius:10px; padding:16px; margin-bottom:20px; {rt_c_shadow}">
+    <div style="background:{rt_box_bg}; border:{rt_box_border}; border-radius:8px; padding:16px; margin-bottom:20px; {rt_c_shadow}">
         <div style="font-size:14px; font-weight:700; color:{rt_box_title}; margin-bottom:4px; display:flex; align-items:center; gap:8px;">
             <span>📊 Real-Time Activity: Users per Minute</span>
             <span style="font-size:10.5px; background:{'rgba(56, 189, 248, 0.15)' if is_dark else '#e8f0fe'}; color:{'#38bdf8' if is_dark else '#1a73e8'}; border:1px solid {'rgba(56, 189, 248, 0.3)' if is_dark else '#d2e3fc'}; padding:2px 8px; border-radius:6px; font-weight:600;">PAST 30 MINS</span>
@@ -5473,7 +5481,7 @@ elif page in ["🟢 Real-Time Active Users", "🟢 Real-Time Visitors"]:
 
     with rt_grid1:
         st.markdown(f"""
-        <div style="background:{rt_box_bg}; border:{rt_box_border}; border-radius:10px; padding:16px; margin-bottom:16px; {rt_c_shadow}">
+        <div style="background:{rt_box_bg}; border:{rt_box_border}; border-radius:8px; padding:16px; margin-bottom:16px; {rt_c_shadow}">
             <div style="font-size:13.5px; font-weight:700; color:{rt_box_title}; margin-bottom:4px; display:flex; align-items:center; gap:6px;">
                 <span>📄 Top Active Pages Right Now</span>
             </div>
@@ -5490,7 +5498,7 @@ elif page in ["🟢 Real-Time Active Users", "🟢 Real-Time Visitors"]:
         st.markdown("</div>", unsafe_allow_html=True)
 
         st.markdown(f"""
-        <div style="background:{rt_box_bg}; border:{rt_box_border}; border-radius:10px; padding:16px; margin-bottom:16px; {rt_c_shadow}">
+        <div style="background:{rt_box_bg}; border:{rt_box_border}; border-radius:8px; padding:16px; margin-bottom:16px; {rt_c_shadow}">
             <div style="font-size:13.5px; font-weight:700; color:{rt_box_title}; margin-bottom:4px; display:flex; align-items:center; gap:6px;">
                 <span>🔗 Real-Time Traffic Sources</span>
             </div>
@@ -5508,7 +5516,7 @@ elif page in ["🟢 Real-Time Active Users", "🟢 Real-Time Visitors"]:
 
     with rt_grid2:
         st.markdown(f"""
-        <div style="background:{rt_box_bg}; border:{rt_box_border}; border-radius:10px; padding:16px; margin-bottom:16px; {rt_c_shadow}">
+        <div style="background:{rt_box_bg}; border:{rt_box_border}; border-radius:8px; padding:16px; margin-bottom:16px; {rt_c_shadow}">
             <div style="font-size:13.5px; font-weight:700; color:{rt_box_title}; margin-bottom:4px; display:flex; align-items:center; gap:6px;">
                 <span>📍 Active Visitor Locations</span>
             </div>
@@ -5525,7 +5533,7 @@ elif page in ["🟢 Real-Time Active Users", "🟢 Real-Time Visitors"]:
         st.markdown("</div>", unsafe_allow_html=True)
 
         st.markdown(f"""
-        <div style="background:{rt_box_bg}; border:{rt_box_border}; border-radius:10px; padding:16px; margin-bottom:16px; {rt_c_shadow}">
+        <div style="background:{rt_box_bg}; border:{rt_box_border}; border-radius:8px; padding:16px; margin-bottom:16px; {rt_c_shadow}">
             <div style="font-size:13.5px; font-weight:700; color:{rt_box_title}; margin-bottom:4px; display:flex; align-items:center; gap:6px;">
                 <span>📱 Device Distribution</span>
             </div>
@@ -5543,7 +5551,7 @@ elif page in ["🟢 Real-Time Active Users", "🟢 Real-Time Visitors"]:
 
     # 6. Live Stream of Recent User Actions
     st.markdown(f"""
-    <div style="background:{rt_box_bg}; border:{rt_box_border}; border-radius:10px; padding:16px; margin-bottom:20px; {rt_c_shadow}">
+    <div style="background:{rt_box_bg}; border:{rt_box_border}; border-radius:8px; padding:16px; margin-bottom:20px; {rt_c_shadow}">
         <div style="font-size:14px; font-weight:700; color:{rt_box_title}; margin-bottom:4px; display:flex; align-items:center; gap:8px;">
             <span>⚡ Live Telemetry Stream &amp; Events</span>
             <span style="font-size:10px; background:{'rgba(16, 185, 129, 0.15)' if is_dark else '#e6f4ea'}; color:{'#34d399' if is_dark else '#137333'}; border:1px solid {'rgba(16, 185, 129, 0.3)' if is_dark else '#ceead6'}; padding:2px 7px; border-radius:10px; font-weight:600;">LIVE FEED</span>
@@ -5668,7 +5676,7 @@ elif page in ["🌐 All Sites & Properties", "🌐 Properties Manager"]:
         p_acc_sub = "#5f6368"
 
     st.markdown(f"""
-    <div style="background:{p_acc_bg}; border:{p_acc_border}; border-left:{p_acc_left}; border-radius:10px; padding:18px 22px; margin-bottom:20px; {p_card_shadow}">
+    <div style="background:{p_acc_bg}; border:{p_acc_border}; border-left:{p_acc_left}; border-radius:8px; padding:18px 22px; margin-bottom:20px; {p_card_shadow}">
         <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
             <div>
                 <div style="font-size:10.5px; font-weight:700; color:{p_acc_title}; text-transform:uppercase; letter-spacing:0.8px;">AUTHENTICATED ACCOUNT TELEMETRY</div>
@@ -5746,7 +5754,7 @@ elif page in ["🌐 All Sites & Properties", "🌐 Properties Manager"]:
     m_c1, m_c2, m_c3, m_c4 = st.columns(4)
     with m_c1:
         st.markdown(f"""
-        <div style="background:{p_card_bg}; border:{p_card_border}; border-top:3px solid {p_c1_col}; border-radius:10px; padding:16px; {p_card_shadow}">
+        <div style="background:{p_card_bg}; border:{p_card_border}; border-top:3px solid {p_c1_col}; border-radius:8px; padding:16px; {p_card_shadow}">
             <div style="font-size:10.5px; font-weight:700; color:{p_c1_col}; text-transform:uppercase; letter-spacing:0.8px;">COMBINED TOTAL CLICKS</div>
             <div style="font-size:32px; font-weight:700; color:{p_c1_col}; margin-top:4px; line-height:1.1;">{p_clicks:,}</div>
             <div style="font-size:12px; color:{p_c_desc}; margin-top:6px;">Across all {len(detailed_sites)} verified properties (Past 28d)</div>
@@ -5754,7 +5762,7 @@ elif page in ["🌐 All Sites & Properties", "🌐 Properties Manager"]:
         """, unsafe_allow_html=True)
     with m_c2:
         st.markdown(f"""
-        <div style="background:{p_card_bg}; border:{p_card_border}; border-top:3px solid {p_c2_col}; border-radius:10px; padding:16px; {p_card_shadow}">
+        <div style="background:{p_card_bg}; border:{p_card_border}; border-top:3px solid {p_c2_col}; border-radius:8px; padding:16px; {p_card_shadow}">
             <div style="font-size:10.5px; font-weight:700; color:{p_c2_col}; text-transform:uppercase; letter-spacing:0.8px;">COMBINED IMPRESSIONS</div>
             <div style="font-size:32px; font-weight:700; color:{p_c2_col}; margin-top:4px; line-height:1.1;">{_fmt_big(p_imps)}</div>
             <div style="font-size:12px; color:{p_c_desc}; margin-top:6px;">Total search visibility ({p_imps:,} total)</div>
@@ -5762,7 +5770,7 @@ elif page in ["🌐 All Sites & Properties", "🌐 Properties Manager"]:
         """, unsafe_allow_html=True)
     with m_c3:
         st.markdown(f"""
-        <div style="background:{p_card_bg}; border:{p_card_border}; border-top:3px solid {p_c3_col}; border-radius:10px; padding:16px; {p_card_shadow}">
+        <div style="background:{p_card_bg}; border:{p_card_border}; border-top:3px solid {p_c3_col}; border-radius:8px; padding:16px; {p_card_shadow}">
             <div style="font-size:10.5px; font-weight:700; color:{p_c3_col}; text-transform:uppercase; letter-spacing:0.8px;">WEIGHTED AVG CTR</div>
             <div style="font-size:32px; font-weight:700; color:{p_c3_col}; margin-top:4px; line-height:1.1;">{p_ctr}%</div>
             <div style="font-size:12px; color:{p_c_desc}; margin-top:6px;">Organic click-through conversion rate</div>
@@ -5770,7 +5778,7 @@ elif page in ["🌐 All Sites & Properties", "🌐 Properties Manager"]:
         """, unsafe_allow_html=True)
     with m_c4:
         st.markdown(f"""
-        <div style="background:{p_card_bg}; border:{p_card_border}; border-top:3px solid {p_c4_col}; border-radius:10px; padding:16px; {p_card_shadow}">
+        <div style="background:{p_card_bg}; border:{p_card_border}; border-top:3px solid {p_c4_col}; border-radius:8px; padding:16px; {p_card_shadow}">
             <div style="font-size:10.5px; font-weight:700; color:{p_c4_col}; text-transform:uppercase; letter-spacing:0.8px;">WEIGHTED AVG POSITION</div>
             <div style="font-size:32px; font-weight:700; color:{p_c4_col}; margin-top:4px; line-height:1.1;">{p_pos}</div>
             <div style="font-size:12px; color:{p_c_desc}; margin-top:6px;">Impression-weighted average ranking</div>
@@ -5790,27 +5798,27 @@ elif page in ["🌐 All Sites & Properties", "🌐 Properties Manager"]:
                 x=df_all_sites['domain'],
                 y=df_all_sites['clicks'],
                 name='Clicks',
-                marker_color='#38bdf8',
+                marker_color='#1a73e8',
                 yaxis='y1'
             ))
             fig_bar.add_trace(go.Bar(
                 x=df_all_sites['domain'],
                 y=df_all_sites['impressions'],
                 name='Impressions',
-                marker_color='#a855f7',
+                marker_color='#9334e6',
                 yaxis='y2'
             ))
             fig_bar.update_layout(
                 barmode='group',
                 paper_bgcolor='rgba(0,0,0,0)',
-                plot_bgcolor='rgba(15, 23, 42, 0.45)',
-                font=dict(color='#94a3b8', family="'Plus Jakarta Sans', sans-serif", size=11),
+                plot_bgcolor='rgba(15, 23, 42, 0.45)' if is_dark else 'rgba(0,0,0,0)',
+                font=dict(color='#94a3b8' if is_dark else '#5f6368', family="'Roboto', sans-serif", size=11),
                 hovermode='x unified',
-                legend=dict(orientation='h', yanchor='bottom', y=1.02, xanchor='right', x=1, font=dict(color='#94a3b8')),
+                legend=dict(orientation='h', yanchor='bottom', y=1.02, xanchor='right', x=1, font=dict(color='#94a3b8' if is_dark else '#5f6368')),
                 margin=dict(l=30, r=35, t=10, b=30),
                 height=310,
-                xaxis=dict(gridcolor='rgba(255, 255, 255, 0.05)'),
-                yaxis=dict(title="Clicks", showgrid=True, gridcolor='rgba(255, 255, 255, 0.05)', rangemode='tozero'),
+                xaxis=dict(gridcolor='rgba(255, 255, 255, 0.05)' if is_dark else '#dadce0'),
+                yaxis=dict(title="Clicks", showgrid=True, gridcolor='rgba(255, 255, 255, 0.05)' if is_dark else '#dadce0', rangemode='tozero'),
                 yaxis2=dict(title="Impressions", overlaying='y', side='right', showgrid=False, rangemode='tozero')
             )
             render_light_chart(fig_bar)
@@ -5822,12 +5830,12 @@ elif page in ["🌐 All Sites & Properties", "🌐 Properties Manager"]:
                 values='clicks',
                 names='domain',
                 hole=0.55,
-                color_discrete_sequence=['#38bdf8', '#a855f7', '#10b981', '#f59e0b', '#ec4899', '#06b6d4', '#6366f1']
+                color_discrete_sequence=['#1a73e8', '#9334e6', '#137333', '#e37400', '#188038', '#f9ab00', '#d93025']
             )
             fig_pie.update_layout(
                 paper_bgcolor='rgba(0,0,0,0)',
                 plot_bgcolor='rgba(0,0,0,0)',
-                font=dict(color='#94a3b8', family="'Plus Jakarta Sans', sans-serif", size=11),
+                font=dict(color='#94a3b8' if is_dark else '#5f6368', family="'Roboto', sans-serif", size=11),
                 margin=dict(l=10, r=10, t=10, b=10),
                 height=310,
                 showlegend=True
@@ -5843,19 +5851,19 @@ elif page in ["🌐 All Sites & Properties", "🌐 Properties Manager"]:
                 y='clicks',
                 color='site',
                 markers=True,
-                color_discrete_sequence=['#38bdf8', '#a855f7', '#10b981', '#f59e0b', '#ec4899', '#06b6d4', '#6366f1']
+                color_discrete_sequence=['#1a73e8', '#9334e6', '#137333', '#e37400', '#188038', '#f9ab00', '#d93025']
             )
             fig_trend.update_layout(
                 paper_bgcolor='rgba(0,0,0,0)',
-                plot_bgcolor='rgba(15, 23, 42, 0.45)',
-                font=dict(color='#94a3b8', family="'Plus Jakarta Sans', sans-serif", size=11),
+                plot_bgcolor='rgba(15, 23, 42, 0.45)' if is_dark else 'rgba(0,0,0,0)',
+                font=dict(color='#94a3b8' if is_dark else '#5f6368', family="'Roboto', sans-serif", size=11),
                 hovermode='x unified',
                 margin=dict(l=30, r=30, t=10, b=25),
                 height=280,
-                legend=dict(orientation='h', yanchor='bottom', y=1.02, xanchor='right', x=1, font=dict(color='#94a3b8'))
+                legend=dict(orientation='h', yanchor='bottom', y=1.02, xanchor='right', x=1, font=dict(color='#94a3b8' if is_dark else '#5f6368'))
             )
-            fig_trend.update_xaxes(gridcolor='rgba(255, 255, 255, 0.05)')
-            fig_trend.update_yaxes(title_text="Daily Clicks", showgrid=True, gridcolor='rgba(255, 255, 255, 0.05)')
+            fig_trend.update_xaxes(gridcolor='rgba(255, 255, 255, 0.05)' if is_dark else '#dadce0')
+            fig_trend.update_yaxes(title_text="Daily Clicks", showgrid=True, gridcolor='rgba(255, 255, 255, 0.05)' if is_dark else '#dadce0')
             render_light_chart(fig_trend)
 
     st.markdown("<div style='height:16px;'></div>", unsafe_allow_html=True)
@@ -5906,27 +5914,27 @@ elif page in ["🌐 All Sites & Properties", "🌐 Properties Manager"]:
         s_type = row['property_type']
         
         is_active = (s_url == st.session_state.current_site)
-        border_style = "1px solid rgba(56, 189, 248, 0.6)" if is_active else "1px solid rgba(255, 255, 255, 0.08)"
-        bg_style = "linear-gradient(90deg, rgba(56, 189, 248, 0.12) 0%, rgba(15, 23, 42, 0.75) 100%)" if is_active else "rgba(15, 23, 42, 0.6)"
-        active_pill = "<span style='background:rgba(56, 189, 248, 0.2); border:1px solid #38bdf8; color:#38bdf8; font-family:\"JetBrains Mono\",monospace; font-size:10px; font-weight:700; padding:2px 8px; border-radius:4px; margin-right:6px;'>ACTIVE NOW</span>" if is_active else ""
-        type_badge = "<span style='background:rgba(16, 185, 129, 0.15); color:#34d399; border:1px solid rgba(16, 185, 129, 0.3); padding:3px 8px; border-radius:12px; font-size:11px; font-weight:600; font-family:\"JetBrains Mono\",monospace;'>🌐 Domain</span>" if "Domain" in s_type else "<span style='background:rgba(244, 63, 94, 0.15); color:#fb7185; border:1px solid rgba(244, 63, 94, 0.3); padding:3px 8px; border-radius:12px; font-size:11px; font-weight:600; font-family:\"JetBrains Mono\",monospace;'>🔗 URL Prefix</span>"
+        border_style = ("1px solid rgba(56, 189, 248, 0.6)" if is_active else "1px solid rgba(255, 255, 255, 0.08)") if is_dark else ("1px solid #1a73e8" if is_active else "1px solid #dadce0")
+        bg_style = ("linear-gradient(90deg, rgba(56, 189, 248, 0.12) 0%, rgba(15, 23, 42, 0.75) 100%)" if is_active else "rgba(15, 23, 42, 0.6)") if is_dark else ("linear-gradient(90deg, #e8f0fe 0%, #ffffff 100%)" if is_active else "#ffffff")
+        active_pill = ("<span style='background:rgba(56, 189, 248, 0.2); border:1px solid #38bdf8; color:#38bdf8; font-family:\"Roboto\", \"Google Sans\", Arial, sans-serif; font-size:10px; font-weight:700; padding:2px 8px; border-radius:4px; margin-right:6px;'>ACTIVE NOW</span>" if is_dark else "<span style='background:#e8f0fe; border:1px solid #d2e3fc; color:#1a73e8; font-family:\"Roboto\", \"Google Sans\", Arial, sans-serif; font-size:10px; font-weight:700; padding:2px 8px; border-radius:4px; margin-right:6px;'>ACTIVE NOW</span>") if is_active else ""
+        type_badge = ("<span style='background:rgba(16, 185, 129, 0.15); color:#34d399; border:1px solid rgba(16, 185, 129, 0.3); padding:3px 8px; border-radius:12px; font-size:11px; font-weight:600; font-family:\"Roboto\", \"Google Sans\", Arial, sans-serif;'>🌐 Domain</span>" if is_dark else "<span style='background:#e6f4ea; color:#137333; border:1px solid #ceead6; padding:3px 8px; border-radius:12px; font-size:11px; font-weight:600; font-family:\"Roboto\", \"Google Sans\", Arial, sans-serif;'>🌐 Domain</span>") if "Domain" in s_type else ("<span style='background:rgba(244, 63, 94, 0.15); color:#fb7185; border:1px solid rgba(244, 63, 94, 0.3); padding:3px 8px; border-radius:12px; font-size:11px; font-weight:600; font-family:\"Roboto\", \"Google Sans\", Arial, sans-serif;'>🔗 URL Prefix</span>" if is_dark else "<span style='background:#fce8e6; color:#d93025; border:1px solid #f5c6cb; padding:3px 8px; border-radius:12px; font-size:11px; font-weight:600; font-family:\"Roboto\", \"Google Sans\", Arial, sans-serif;'>🔗 URL Prefix</span>")
 
         c_card, c_act1, c_act2 = st.columns([5, 2.5, 2.5])
         with c_card:
             st.markdown(f"""
-            <div style="background:{bg_style}; border:{border_style}; border-radius:10px; padding:14px 18px; margin-bottom:10px; backdrop-filter:blur(10px);">
+            <div style="background:{bg_style}; border:{border_style}; border-radius:8px; padding:14px 18px; margin-bottom:10px; backdrop-filter:blur(10px);">
                 <div style="display:flex; align-items:center; gap:8px;">
                     {active_pill}
-                    <span style="font-size:15px; font-weight:700; color:#f8fafc; font-family:'Plus Jakarta Sans',sans-serif;">#{row['Rank']} {s_domain}</span>
+                    <span style="font-size:15px; font-weight:700; color:{'#f8fafc' if is_dark else '#202124'}; font-family:'Roboto', 'Google Sans', Arial, sans-serif;">#{row['Rank']} {s_domain}</span>
                     {type_badge}
                 </div>
-                <div style="font-size:12px; color:#64748b; margin: 4px 0 8px 0; font-family:'JetBrains Mono',monospace; word-break:break-all;">{s_url}</div>
-                <div style="display:flex; gap:14px; flex-wrap:wrap; font-size:12px; color:#94a3b8; margin-top:4px; font-family:'JetBrains Mono',monospace;">
-                    <span>Clicks: <b style="color:#38bdf8;">{s_clicks:,}</b></span>
-                    <span>Impressions: <b style="color:#c084fc;">{s_imps:,}</b></span>
-                    <span>CTR: <b style="color:#34d399;">{s_ctr}%</b></span>
-                    <span>Avg Pos: <b style="color:#fbbf24;">{s_pos}</b></span>
-                    <span>Share: <b style="color:#f8fafc;">{s_share}%</b></span>
+                <div style="font-size:12px; color:{'#64748b' if is_dark else '#5f6368'}; margin: 4px 0 8px 0; font-family:'Roboto', 'Google Sans', Arial, sans-serif; word-break:break-all;">{s_url}</div>
+                <div style="display:flex; gap:14px; flex-wrap:wrap; font-size:12px; color:{'#94a3b8' if is_dark else '#5f6368'}; margin-top:4px; font-family:'Roboto', 'Google Sans', Arial, sans-serif;">
+                    <span>Clicks: <b style="color:{'#38bdf8' if is_dark else '#1a73e8'};">{s_clicks:,}</b></span>
+                    <span>Impressions: <b style="color:{'#c084fc' if is_dark else '#9334e6'};">{s_imps:,}</b></span>
+                    <span>CTR: <b style="color:{'#34d399' if is_dark else '#137333'};">{s_ctr}%</b></span>
+                    <span>Avg Pos: <b style="color:{'#fbbf24' if is_dark else '#e37400'};">{s_pos}</b></span>
+                    <span>Share: <b style="color:{'#f8fafc' if is_dark else '#202124'};">{s_share}%</b></span>
                 </div>
             </div>
             """, unsafe_allow_html=True)
@@ -6085,11 +6093,11 @@ elif page in ["🎯 Top Keywords & Queries", "🔍 Keywords"]:
                 c_b1, c_b2 = st.columns(2)
                 with c_b1:
                     b_pie = pd.DataFrame({'Type': ['Branded', 'Non-Branded'], 'Clicks': [b_metrics['branded_clicks'], b_metrics['non_branded_clicks']]})
-                    fig_b = px.pie(b_pie, values='Clicks', names='Type', color_discrete_sequence=['#10b981', '#38bdf8'])
+                    fig_b = px.pie(b_pie, values='Clicks', names='Type', color_discrete_sequence=['#1a73e8', '#9334e6'])
                     fig_b.update_layout(
                         paper_bgcolor='rgba(0,0,0,0)',
                         plot_bgcolor='rgba(0,0,0,0)',
-                        font=dict(color='#94a3b8', family="'Plus Jakarta Sans', sans-serif")
+                        font=dict(color='#94a3b8' if is_dark else '#5f6368', family="'Roboto', sans-serif")
                     )
                     render_light_chart(fig_b)
                 with c_b2:
@@ -6237,14 +6245,14 @@ elif page in ["⚡ Core Web Vitals & Quick Wins", "⚡ Quick Wins"]:
                 size='impressions',
                 color='ctr',
                 hover_data=['query', 'clicks', 'Est. Upside'],
-                color_continuous_scale=['#2563eb', '#8b5cf6', '#10b981']
+                color_continuous_scale=['#1a73e8', '#9334e6', '#137333']
             )
             fig_qw.update_layout(
                 paper_bgcolor='rgba(0,0,0,0)',
-                plot_bgcolor='rgba(15, 23, 42, 0.45)' if is_dark else '#f8fafc',
-                font=dict(color='#94a3b8' if is_dark else '#5f6368', family="'Inter', sans-serif"),
-                xaxis=dict(gridcolor='rgba(255, 255, 255, 0.05)' if is_dark else '#e2e8f0', title="Ranking Position (Striking Distance)"),
-                yaxis=dict(gridcolor='rgba(255, 255, 255, 0.05)' if is_dark else '#e2e8f0', title="Search Impressions"),
+                plot_bgcolor='rgba(15, 23, 42, 0.45)' if is_dark else 'rgba(0,0,0,0)',
+                font=dict(color='#94a3b8' if is_dark else '#5f6368', family="'Roboto', sans-serif"),
+                xaxis=dict(gridcolor='rgba(255, 255, 255, 0.05)' if is_dark else '#dadce0', title="Ranking Position (Striking Distance)"),
+                yaxis=dict(gridcolor='rgba(255, 255, 255, 0.05)' if is_dark else '#dadce0', title="Search Impressions"),
                 height=380,
                 margin=dict(l=30, r=20, t=20, b=30)
             )
@@ -6264,7 +6272,7 @@ elif page in ["⚡ Core Web Vitals & Quick Wins", "⚡ Quick Wins"]:
             )
         else:
             st.markdown(f"""
-            <div style="background:{'rgba(15, 23, 42, 0.65)' if is_dark else '#ffffff'}; border:1px dashed {'rgba(56, 189, 248, 0.3)' if is_dark else '#dadce0'}; border-radius:10px; padding:28px 20px; text-align:center; margin:14px 0;">
+            <div style="background:{'rgba(15, 23, 42, 0.65)' if is_dark else '#ffffff'}; border:1px dashed {'rgba(56, 189, 248, 0.3)' if is_dark else '#dadce0'}; border-radius:8px; padding:28px 20px; text-align:center; margin:14px 0;">
                 <div style="font-size:28px; margin-bottom:8px;">🎯</div>
                 <div style="font-size:15px; font-weight:700; color:{'#f8fafc' if is_dark else '#0f172a'};">No Striking Distance Candidates Found</div>
                 <div style="font-size:12.5px; color:{'#94a3b8' if is_dark else '#64748b'}; max-width:480px; margin:6px auto 0 auto; line-height:1.5;">
@@ -6447,15 +6455,15 @@ elif page == "📈 Custom CTR Curve":
         ctr_curve = build_empirical_ctr_curve(df)
         if not ctr_curve.empty:
             fig_curve = go.Figure()
-            fig_curve.add_trace(go.Scatter(x=ctr_curve['serp_rank'], y=ctr_curve['actual_ctr'], name='Your Actual CTR %', line=dict(color='#10b981', width=3), mode='lines+markers'))
-            fig_curve.add_trace(go.Scatter(x=ctr_curve['serp_rank'], y=ctr_curve['benchmark_ctr'], name='Industry Benchmark CTR %', line=dict(color='#38bdf8', width=2, dash='dash'), mode='lines'))
+            fig_curve.add_trace(go.Scatter(x=ctr_curve['serp_rank'], y=ctr_curve['actual_ctr'], name='Your Actual CTR %', line=dict(color='#137333', width=3), mode='lines+markers'))
+            fig_curve.add_trace(go.Scatter(x=ctr_curve['serp_rank'], y=ctr_curve['benchmark_ctr'], name='Industry Benchmark CTR %', line=dict(color='#1a73e8', width=2, dash='dash'), mode='lines'))
             fig_curve.update_layout(
                 paper_bgcolor='rgba(0,0,0,0)',
-                plot_bgcolor='rgba(15, 23, 42, 0.45)',
-                font=dict(color='#94a3b8', family="'Plus Jakarta Sans', sans-serif"),
-                xaxis=dict(title="SERP Rank (1 - 20)", gridcolor='rgba(255, 255, 255, 0.05)', dtick=1),
-                yaxis=dict(title="Click-Through Rate (%)", gridcolor='rgba(255, 255, 255, 0.05)'),
-                legend=dict(font=dict(color='#94a3b8'))
+                plot_bgcolor='rgba(15, 23, 42, 0.45)' if is_dark else 'rgba(0,0,0,0)',
+                font=dict(color='#94a3b8' if is_dark else '#5f6368', family="'Roboto', 'Google Sans', Arial, sans-serif"),
+                xaxis=dict(title="SERP Rank (1 - 20)", gridcolor='rgba(255, 255, 255, 0.05)' if is_dark else '#dadce0', dtick=1),
+                yaxis=dict(title="Click-Through Rate (%)", gridcolor='rgba(255, 255, 255, 0.05)' if is_dark else '#dadce0'),
+                legend=dict(font=dict(color='#94a3b8' if is_dark else '#5f6368'))
             )
             render_light_chart(fig_curve)
             st.dataframe(ctr_curve[['serp_rank', 'actual_ctr', 'benchmark_ctr', 'total_clicks', 'total_impressions', 'ctr_performance']], use_container_width=True)
@@ -6586,11 +6594,11 @@ elif page in ["🎯 Search Intent & Regex", "🎯 Intent & Regex"]:
                 with c1:
                     intent_counts = intent_df['intent'].value_counts().reset_index()
                     intent_counts.columns = ['Intent', 'Count']
-                    fig_i = px.pie(intent_counts, values='Count', names='Intent', color_discrete_sequence=['#38bdf8', '#a855f7', '#10b981', '#f59e0b'])
+                    fig_i = px.pie(intent_counts, values='Count', names='Intent', color_discrete_sequence=['#1a73e8', '#9334e6', '#137333', '#e37400'])
                     fig_i.update_layout(
                         paper_bgcolor='rgba(0,0,0,0)',
                         plot_bgcolor='rgba(0,0,0,0)',
-                        font=dict(color='#94a3b8', family="'Plus Jakarta Sans', sans-serif")
+                        font=dict(color='#94a3b8' if is_dark else '#5f6368', family="'Roboto', 'Google Sans', Arial, sans-serif")
                     )
                     render_light_chart(fig_i)
                 with c2:
@@ -6672,13 +6680,13 @@ elif page in ["⚙️ Settings & Google Connection", "⚙️ Settings & Connecti
 elif page in ["🚨 24/7 Anomaly & Telegram Bot", "🚨 Alerts"]:
     render_back_to_overview("anomaly_bot")
     st.markdown("""
-    <div style="background:rgba(15, 23, 42, 0.7); border:1px solid rgba(239, 68, 68, 0.3); border-radius:12px; padding:20px; margin-bottom:20px; backdrop-filter:blur(8px);">
+    <div style="background:#ffffff; border:1px solid #dadce0; border-radius:8px; padding:20px; margin-bottom:20px;">
         <div style="display:flex; justify-content:space-between; align-items:center;">
             <div>
-                <div style="font-size:20px; font-weight:800; color:#ef4444; letter-spacing:-0.3px;">🚨 24/7 SEARCH ANOMALY DETECTION & TELEGRAM BOT</div>
-                <div style="font-size:12.5px; color:#94a3b8; margin-top:4px;">Autonomous search anomaly monitoring & instant alerts for traffic drops, position slumps, and CTR opportunities via official free Telegram Bot API.</div>
+                <div style="font-size:20px; font-weight:400; color:#d93025; letter-spacing:-0.3px;">🚨 24/7 SEARCH ANOMALY DETECTION & TELEGRAM BOT</div>
+                <div style="font-size:12.5px; color:#5f6368; margin-top:4px;">Autonomous search anomaly monitoring & instant alerts for traffic drops, position slumps, and CTR opportunities via official free Telegram Bot API.</div>
             </div>
-            <div style="background:rgba(239,68,68,0.15); border:1px solid rgba(239,68,68,0.4); padding:4px 10px; border-radius:8px; font-size:11px; font-family:'JetBrains Mono',monospace; color:#ef4444; font-weight:700;">● ZERO-COST TELEMETRY</div>
+            <div style="background:#f8f9fa; border:1px solid #dadce0; padding:4px 10px; border-radius:8px; font-size:11px; font-family:'Roboto', 'Google Sans', Arial, sans-serif; color:#d93025; font-weight:700;">● ZERO-COST TELEMETRY</div>
         </div>
     </div>
     """, unsafe_allow_html=True)
@@ -6716,9 +6724,9 @@ elif page in ["🚨 24/7 Anomaly & Telegram Bot", "🚨 Alerts"]:
                         for an in anomalies:
                             sev = an.get('severity', 'INFO')
                             st.markdown(f"""
-                            <div style="background:rgba(30, 41, 59, 0.6); border-left:4px solid {'#ef4444' if sev=='CRITICAL' else '#f59e0b'}; border-radius:6px; padding:10px 14px; margin-bottom:8px;">
-                                <div style="font-size:13px; font-weight:700; color:#f8fafc;">{an.get('title')}</div>
-                                <div style="font-size:11.5px; color:#cbd5e1; margin-top:2px;">{an.get('message')}</div>
+                            <div style="background:#f8f9fa; border-left:4px solid {'#d93025' if sev=='CRITICAL' else '#b06000'}; border-radius:8px; padding:10px 14px; margin-bottom:8px;">
+                                <div style="font-size:13px; font-weight:700; color:#202124;">{an.get('title')}</div>
+                                <div style="font-size:11.5px; color:#5f6368; margin-top:2px;">{an.get('message')}</div>
                             </div>
                             """, unsafe_allow_html=True)
                     else:
@@ -6738,13 +6746,13 @@ elif page in ["🚨 24/7 Anomaly & Telegram Bot", "🚨 Alerts"]:
 elif page in ["📤 Reports & PDF Export", "📤 Reports & Export"]:
     render_back_to_overview("reports")
     st.markdown("""
-    <div style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(56, 189, 248, 0.3); border-radius:14px; padding:22px; margin-bottom:24px; backdrop-filter:blur(10px);">
+    <div style="background:#ffffff; border:1px solid #dadce0; border-radius:8px; padding:22px; margin-bottom:24px;">
         <div style="display:flex; justify-content:space-between; align-items:center;">
             <div>
-                <div style="font-size:22px; font-weight:800; color:#38bdf8; letter-spacing:-0.4px;">📤 ENTERPRISE REPORTS & ALL-IN-ONE MASTER DATA EXPORT</div>
-                <div style="font-size:13px; color:#94a3b8; margin-top:4px;">Unified multi-channel export suite. Compile and download all 27 enterprise analytical datasets simultaneously for deep offline analysis in Excel, Power BI, Tableau, or Google Sheets.</div>
+                <div style="font-size:22px; font-weight:400; color:#38bdf8; letter-spacing:-0.4px;">📤 ENTERPRISE REPORTS & ALL-IN-ONE MASTER DATA EXPORT</div>
+                <div style="font-size:13px; color:#5f6368; margin-top:4px;">Unified multi-channel export suite. Compile and download all 27 enterprise analytical datasets simultaneously for deep offline analysis in Excel, Power BI, Tableau, or Google Sheets.</div>
             </div>
-            <div style="background:rgba(56, 189, 248, 0.12); border:1px solid rgba(56, 189, 248, 0.35); padding:6px 14px; border-radius:8px; font-size:12px; font-family:'JetBrains Mono',monospace; color:#38bdf8; font-weight:700;">● 27 FEATURES READY</div>
+            <div style="background:#e8f0fe; border:1px solid #d2e3fc; padding:6px 14px; border-radius:8px; font-size:12px; font-family:'Roboto', 'Google Sans', Arial, sans-serif; color:#1a73e8; font-weight:700;">● 27 FEATURES READY</div>
         </div>
     </div>
     """, unsafe_allow_html=True)
@@ -6756,12 +6764,12 @@ elif page in ["📤 Reports & PDF Export", "📤 Reports & Export"]:
 
     # Hero Card: All-in-One 27-Feature Master Export
     st.markdown("""
-    <div style="background:linear-gradient(135deg, rgba(30, 41, 59, 0.85), rgba(15, 23, 42, 0.95)); border:1.5px solid rgba(56, 189, 248, 0.4); border-radius:16px; padding:22px; margin-bottom:22px; box-shadow:0 12px 32px rgba(0,0,0,0.35);">
+    <div style="background:#ffffff; border:1px solid #dadce0; border-radius:8px; padding:22px; margin-bottom:22px; box-shadow:0 1px 2px rgba(60,64,67,0.1);">
         <div style="display:flex; align-items:center; gap:12px;">
-            <div style="background:#0284c7; width:40px; height:40px; border-radius:10px; display:flex; align-items:center; justify-content:center; font-size:22px;">📦</div>
+            <div style="background:#1a73e8; width:40px; height:40px; border-radius:8px; display:flex; align-items:center; justify-content:center; font-size:22px;">📦</div>
             <div>
-                <div style="font-size:18px; font-weight:800; color:#f8fafc;">Universal 27-in-1 Master Data Export Suite</div>
-                <div style="font-size:12.5px; color:#cbd5e1;">One-click bulk export across all 27 analytical tools in this dashboard. Ideal for data scientists, SEO teams, and executive reporting.</div>
+                <div style="font-size:18px; font-weight:700; color:#202124;">Universal 27-in-1 Master Data Export Suite</div>
+                <div style="font-size:12.5px; color:#5f6368;">One-click bulk export across all 27 analytical tools in this dashboard. Ideal for data scientists, SEO teams, and executive reporting.</div>
             </div>
         </div>
     </div>
@@ -6772,34 +6780,34 @@ elif page in ["📤 Reports & PDF Export", "📤 Reports & Export"]:
     with exp_col1:
         st.markdown("""
         <div class="gsc-scorecard">
-            <div style="font-size:11px; color:#94a3b8; text-transform:uppercase; font-family:'JetBrains Mono',monospace;">DATASETS COMPILED</div>
-            <div style="font-size:26px; font-weight:800; color:#38bdf8; margin-top:4px;">27 / 27</div>
-            <div style="font-size:11px; color:#38bdf8; margin-top:2px;">100% Complete Suite</div>
+            <div style="font-size:11px; color:#5f6368; text-transform:uppercase; font-weight:700; font-family:'Roboto', 'Google Sans', Arial, sans-serif;">DATASETS COMPILED</div>
+            <div style="font-size:26px; font-weight:700; color:#1a73e8; margin-top:4px;">27 / 27</div>
+            <div style="font-size:11px; color:#1a73e8; margin-top:2px;">100% Complete Suite</div>
         </div>
         """, unsafe_allow_html=True)
     with exp_col2:
         total_rows_compiled = sum(len(d) for d in datasets_23.values())
         st.markdown(f"""
         <div class="gsc-scorecard">
-            <div style="font-size:11px; color:#94a3b8; text-transform:uppercase; font-family:'JetBrains Mono',monospace;">TOTAL DATA ROWS</div>
-            <div style="font-size:26px; font-weight:800; color:#10b981; margin-top:4px;">{total_rows_compiled:,}</div>
-            <div style="font-size:11px; color:#10b981; margin-top:2px;">Cleaned & Structured</div>
+            <div style="font-size:11px; color:#5f6368; text-transform:uppercase; font-weight:700; font-family:'Roboto', 'Google Sans', Arial, sans-serif;">TOTAL DATA ROWS</div>
+            <div style="font-size:26px; font-weight:700; color:#137333; margin-top:4px;">{total_rows_compiled:,}</div>
+            <div style="font-size:11px; color:#137333; margin-top:2px;">Cleaned & Structured</div>
         </div>
         """, unsafe_allow_html=True)
     with exp_col3:
         st.markdown("""
         <div class="gsc-scorecard">
-            <div style="font-size:11px; color:#94a3b8; text-transform:uppercase; font-family:'JetBrains Mono',monospace;">EXCEL WORKBOOK TABS</div>
-            <div style="font-size:26px; font-weight:800; color:#f59e0b; margin-top:4px;">27 Sheets</div>
-            <div style="font-size:11px; color:#f59e0b; margin-top:2px;">Pre-styled with Headers</div>
+            <div style="font-size:11px; color:#5f6368; text-transform:uppercase; font-weight:700; font-family:'Roboto', 'Google Sans', Arial, sans-serif;">EXCEL WORKBOOK TABS</div>
+            <div style="font-size:26px; font-weight:700; color:#b06000; margin-top:4px;">27 Sheets</div>
+            <div style="font-size:11px; color:#b06000; margin-top:2px;">Pre-styled with Headers</div>
         </div>
         """, unsafe_allow_html=True)
     with exp_col4:
         st.markdown("""
         <div class="gsc-scorecard">
-            <div style="font-size:11px; color:#94a3b8; text-transform:uppercase; font-family:'JetBrains Mono',monospace;">ANALYSIS COMPATIBILITY</div>
-            <div style="font-size:26px; font-weight:800; color:#a78bfa; margin-top:4px;">Excel / BI / Python</div>
-            <div style="font-size:11px; color:#a78bfa; margin-top:2px;">Power BI & Sheets Ready</div>
+            <div style="font-size:11px; color:#5f6368; text-transform:uppercase; font-weight:700; font-family:'Roboto', 'Google Sans', Arial, sans-serif;">ANALYSIS COMPATIBILITY</div>
+            <div style="font-size:26px; font-weight:700; color:#9334e6; margin-top:4px;">Excel / BI / Python</div>
+            <div style="font-size:11px; color:#9334e6; margin-top:2px;">Power BI & Sheets Ready</div>
         </div>
         """, unsafe_allow_html=True)
 
@@ -6809,10 +6817,10 @@ elif page in ["📤 Reports & PDF Export", "📤 Reports & Export"]:
     b_col1, b_col2, b_col3 = st.columns(3)
     with b_col1:
         st.markdown("""
-        <div style="background:rgba(30, 41, 59, 0.6); border:1px solid rgba(16, 185, 129, 0.3); border-radius:12px; padding:14px; text-align:center; margin-bottom:12px;">
+        <div style="background:#ffffff; border:1px solid #dadce0; border-radius:8px; padding:14px; text-align:center; margin-bottom:12px;">
             <div style="font-size:24px; margin-bottom:4px;">📊</div>
-            <div style="font-weight:700; color:#10b981; font-size:14px; margin-bottom:2px;">Master Excel Workbook</div>
-            <div style="font-size:11px; color:#94a3b8;">All 27 tools in 27 separate, styled sheets (.xlsx)</div>
+            <div style="font-weight:700; color:#137333; font-size:14px; margin-bottom:2px;">Master Excel Workbook</div>
+            <div style="font-size:11px; color:#5f6368;">All 27 tools in 27 separate, styled sheets (.xlsx)</div>
         </div>
         """, unsafe_allow_html=True)
         try:
@@ -6830,10 +6838,10 @@ elif page in ["📤 Reports & PDF Export", "📤 Reports & Export"]:
 
     with b_col2:
         st.markdown("""
-        <div style="background:rgba(30, 41, 59, 0.6); border:1px solid rgba(56, 189, 248, 0.3); border-radius:12px; padding:14px; text-align:center; margin-bottom:12px;">
+        <div style="background:#ffffff; border:1px solid #dadce0; border-radius:8px; padding:14px; text-align:center; margin-bottom:12px;">
             <div style="font-size:24px; margin-bottom:4px;">🗜️</div>
-            <div style="font-weight:700; color:#38bdf8; font-size:14px; margin-bottom:2px;">Universal ZIP Archive</div>
-            <div style="font-size:11px; color:#94a3b8;">27 individual CSV files + README Data Guide (.zip)</div>
+            <div style="font-weight:700; color:#1a73e8; font-size:14px; margin-bottom:2px;">Universal ZIP Archive</div>
+            <div style="font-size:11px; color:#5f6368;">27 individual CSV files + README Data Guide (.zip)</div>
         </div>
         """, unsafe_allow_html=True)
         try:
@@ -6851,10 +6859,10 @@ elif page in ["📤 Reports & PDF Export", "📤 Reports & Export"]:
 
     with b_col3:
         st.markdown("""
-        <div style="background:rgba(30, 41, 59, 0.6); border:1px solid rgba(168, 85, 247, 0.3); border-radius:12px; padding:14px; text-align:center; margin-bottom:12px;">
+        <div style="background:#ffffff; border:1px solid #dadce0; border-radius:8px; padding:14px; text-align:center; margin-bottom:12px;">
             <div style="font-size:24px; margin-bottom:4px;">📄</div>
-            <div style="font-weight:700; color:#c084fc; font-size:14px; margin-bottom:2px;">Complete JSON Master Dump</div>
-            <div style="font-size:11px; color:#94a3b8;">Machine-readable hierarchical export (.json)</div>
+            <div style="font-weight:700; color:#9334e6; font-size:14px; margin-bottom:2px;">Complete JSON Master Dump</div>
+            <div style="font-size:11px; color:#5f6368;">Machine-readable hierarchical export (.json)</div>
         </div>
         """, unsafe_allow_html=True)
         try:
@@ -6872,7 +6880,7 @@ elif page in ["📤 Reports & PDF Export", "📤 Reports & Export"]:
 
     # Expandable preview of all 27 datasets
     with st.expander("📋 Click to Preview All 27 Exported Datasets & Data Dictionary", expanded=False):
-        st.markdown("<div style='font-size:13px; color:#94a3b8; margin-bottom:12px;'>The following 27 datasets are compiled in the master export packages:</div>", unsafe_allow_html=True)
+        st.markdown("<div style='font-size:13px; color:#5f6368; margin-bottom:12px;'>The following 27 datasets are compiled in the master export packages:</div>", unsafe_allow_html=True)
         for idx, (sheet_name, d_df) in enumerate(datasets_23.items(), 1):
             st.markdown(f"**{idx}. `{sheet_name}`** — *{len(d_df)} rows, {len(d_df.columns)} columns*")
             st.dataframe(d_df.head(5), use_container_width=True)
@@ -7249,13 +7257,13 @@ elif page == "🕷️ Technical On-Page Crawler":
 elif page == "✨ AI Meta & Schema Studio":
     render_back_to_overview("ai_studio")
     st.markdown("""
-    <div style="background:rgba(15, 23, 42, 0.7); border:1px solid rgba(245, 158, 11, 0.35); border-radius:12px; padding:20px; margin-bottom:20px; backdrop-filter:blur(8px);">
+    <div style="background:#ffffff; border:1px solid #dadce0; border-radius:8px; padding:20px; margin-bottom:20px;">
         <div style="display:flex; justify-content:space-between; align-items:center;">
             <div>
-                <div style="font-size:20px; font-weight:800; color:#fbbf24; letter-spacing:-0.3px;">✨ AI HIGH-CTR META & JSON-LD SCHEMA STUDIO</div>
-                <div style="font-size:12.5px; color:#94a3b8; margin-top:4px;">Craft click-generating Meta Titles and Descriptions using proven CTR formulas or free Gemini AI, plus generate Google-validated JSON-LD Schema markups.</div>
+                <div style="font-size:22px; font-weight:400; color:#202124;">✨ AI HIGH-CTR META & JSON-LD SCHEMA STUDIO</div>
+                <div style="font-size:14px; color:#5f6368; margin-top:4px;">Craft click-generating Meta Titles and Descriptions using proven CTR formulas or free Gemini AI, plus generate Google-validated JSON-LD Schema markups.</div>
             </div>
-            <div style="background:rgba(245,158,11,0.15); border:1px solid rgba(245,158,11,0.4); padding:4px 10px; border-radius:8px; font-size:11px; font-family:'JetBrains Mono',monospace; color:#fbbf24; font-weight:700;">● CTR OPTIMIZER</div>
+            <div style="background:#e8f0fe; border:1px solid #d2e3fc; padding:4px 10px; border-radius:8px; font-size:11px; font-family:'Roboto', 'Google Sans', Arial, sans-serif; color:#1a73e8; font-weight:700;">● CTR OPTIMIZER</div>
         </div>
     </div>
     """, unsafe_allow_html=True)
@@ -7278,22 +7286,22 @@ elif page == "✨ AI Meta & Schema Studio":
             for i, var in enumerate(variations, start=1):
                 t_len = var.get('title_length', len(var.get('title', '')))
                 d_len = var.get('desc_length', len(var.get('description', '')))
-                t_color = "#10b981" if 40 <= t_len <= 60 else "#fbbf24"
-                d_color = "#10b981" if 130 <= d_len <= 160 else "#fbbf24"
+                t_color = "#137333" if 40 <= t_len <= 60 else "#b06000"
+                d_color = "#137333" if 130 <= d_len <= 160 else "#b06000"
 
                 st.markdown(f"""
-                <div style="background:rgba(15, 23, 42, 0.6); border:1px solid rgba(56, 189, 248, 0.25); border-radius:10px; padding:16px; margin-bottom:12px;">
+                <div style="background:#ffffff; border:1px solid #dadce0; border-radius:8px; padding:16px; margin-bottom:12px;">
                     <div style="display:flex; justify-content:space-between; align-items:center;">
-                        <span style="font-size:13px; font-weight:700; color:#38bdf8;">{var.get('style')}</span>
-                        <span style="font-size:10.5px; font-family:'JetBrains Mono',monospace; background:rgba(255,255,255,0.06); padding:2px 8px; border-radius:4px; color:#94a3b8;">Formula: {var.get('ctr_formula')}</span>
+                        <span style="font-size:13px; font-weight:700; color:#1a73e8;">{var.get('style')}</span>
+                        <span style="font-size:10.5px; font-family:'Roboto', 'Google Sans', Arial, sans-serif; background:#f8f9fa; padding:2px 8px; border-radius:4px; color:#5f6368;">Formula: {var.get('ctr_formula')}</span>
                     </div>
                     <!-- Google SERP Snippet Preview -->
-                    <div style="background:#202124; border-radius:8px; padding:14px; margin-top:10px; font-family:Arial,sans-serif;">
-                        <div style="font-size:11px; color:#bdc1c6;">https://example.com › blog › {kw_input.lower().replace(' ', '-')}</div>
-                        <div style="font-size:17px; color:#8ab4f8; margin-top:2px; font-weight:400; cursor:pointer;">{var.get('title')}</div>
-                        <div style="font-size:13px; color:#bdc1c6; margin-top:4px; line-height:1.4;">{var.get('description')}</div>
+                    <div style="background:#ffffff; border:1px solid #dadce0; border-radius:8px; padding:14px; margin-top:10px; font-family:'Roboto', 'Google Sans', Arial, sans-serif;">
+                        <div style="font-size:11px; color:#5f6368;">https://example.com › blog › {kw_input.lower().replace(' ', '-')}</div>
+                        <div style="font-size:17px; color:#1a73e8; margin-top:2px; font-weight:400; cursor:pointer;">{var.get('title')}</div>
+                        <div style="font-size:13px; color:#202124; margin-top:4px; line-height:1.4;">{var.get('description')}</div>
                     </div>
-                    <div style="display:flex; gap:16px; margin-top:10px; font-size:11.5px; font-family:'JetBrains Mono',monospace;">
+                    <div style="display:flex; gap:16px; margin-top:10px; font-size:11.5px; font-family:'Roboto', 'Google Sans', Arial, sans-serif;">
                         <span style="color:{t_color};">Title: {t_len} / 60 chars</span>
                         <span style="color:{d_color};">Description: {d_len} / 160 chars</span>
                     </div>
@@ -7333,13 +7341,13 @@ elif page == "✨ AI Meta & Schema Studio":
 elif page == "🔌 WordPress 1-Click Sync":
     render_back_to_overview("wp_sync")
     st.markdown("""
-    <div style="background:rgba(15, 23, 42, 0.7); border:1px solid rgba(2, 132, 199, 0.35); border-radius:12px; padding:20px; margin-bottom:20px; backdrop-filter:blur(8px);">
+    <div style="background:#ffffff; border:1px solid #dadce0; border-radius:8px; padding:20px; margin-bottom:20px;">
         <div style="display:flex; justify-content:space-between; align-items:center;">
             <div>
-                <div style="font-size:20px; font-weight:800; color:#38bdf8; letter-spacing:-0.3px;">🔌 WORDPRESS REST API 1-CLICK SYNC & PUBLISHER</div>
-                <div style="font-size:12.5px; color:#94a3b8; margin-top:4px;">Connect directly to your WordPress website using native Application Passwords (100% free, zero paid plugins). 1-click update meta titles & descriptions and publish SEO drafts.</div>
+                <div style="font-size:22px; font-weight:400; color:#202124;">🔌 WORDPRESS REST API 1-CLICK SYNC & PUBLISHER</div>
+                <div style="font-size:14px; color:#5f6368; margin-top:4px;">Connect directly to your WordPress website using native Application Passwords (100% free, zero paid plugins). 1-click update meta titles & descriptions and publish SEO drafts.</div>
             </div>
-            <div style="background:rgba(2,132,199,0.15); border:1px solid rgba(2,132,199,0.4); padding:4px 10px; border-radius:8px; font-size:11px; font-family:'JetBrains Mono',monospace; color:#38bdf8; font-weight:700;">● WP NATIVE REST</div>
+            <div style="background:#e8f0fe; border:1px solid #d2e3fc; padding:4px 10px; border-radius:8px; font-size:11px; font-family:'Roboto', 'Google Sans', Arial, sans-serif; color:#1a73e8; font-weight:700;">● WP NATIVE REST</div>
         </div>
     </div>
     """, unsafe_allow_html=True)
@@ -7427,13 +7435,13 @@ elif page == "🔌 WordPress 1-Click Sync":
 elif page == "💼 White-Label Client Portal":
     render_back_to_overview("client_portal")
     st.markdown("""
-    <div style="background:rgba(15, 23, 42, 0.7); border:1px solid rgba(56, 189, 248, 0.35); border-radius:12px; padding:20px; margin-bottom:20px; backdrop-filter:blur(8px);">
+    <div style="background:#ffffff; border:1px solid #dadce0; border-radius:8px; padding:20px; margin-bottom:20px;">
         <div style="display:flex; justify-content:space-between; align-items:center;">
             <div>
-                <div style="font-size:20px; font-weight:800; color:#38bdf8; letter-spacing:-0.3px;">💼 WHITE-LABEL CLIENT PORTAL & EXECUTIVE REPORTING</div>
-                <div style="font-size:12.5px; color:#94a3b8; margin-top:4px;">Presentation-ready executive client interface. Brand with your agency name, customize reporting domain, and download multi-page executive client PDF audits.</div>
+                <div style="font-size:22px; font-weight:400; color:#202124;">💼 WHITE-LABEL CLIENT PORTAL & EXECUTIVE REPORTING</div>
+                <div style="font-size:14px; color:#5f6368; margin-top:4px;">Presentation-ready executive client interface. Brand with your agency name, customize reporting domain, and download multi-page executive client PDF audits.</div>
             </div>
-            <div style="background:rgba(56,189,248,0.15); border:1px solid rgba(56,189,248,0.4); padding:4px 10px; border-radius:8px; font-size:11px; font-family:'JetBrains Mono',monospace; color:#38bdf8; font-weight:700;">● WHITE-LABEL AGENCY</div>
+            <div style="background:#e8f0fe; border:1px solid #d2e3fc; padding:4px 10px; border-radius:8px; font-size:11px; font-family:'Roboto', 'Google Sans', Arial, sans-serif; color:#1a73e8; font-weight:700;">● WHITE-LABEL AGENCY</div>
         </div>
     </div>
     """, unsafe_allow_html=True)
@@ -7458,33 +7466,33 @@ elif page == "💼 White-Label Client Portal":
         with wl_k1:
             st.markdown(f"""
             <div class="gsc-scorecard">
-                <div style="font-size:11px; color:#94a3b8; font-family:'JetBrains Mono',monospace;">TOTAL CLICKS</div>
-                <div style="font-size:26px; font-weight:800; color:#38bdf8; margin-top:4px;">{overview_data.get('total_clicks', 0):,}</div>
-                <div style="font-size:11px; color:#38bdf8; margin-top:2px;">Google Search Traffic</div>
+                <div style="font-size:11px; font-weight:700; color:#5f6368; font-family:'Roboto', 'Google Sans', Arial, sans-serif;">TOTAL CLICKS</div>
+                <div style="font-size:26px; font-weight:800; color:#1a73e8; margin-top:4px;">{overview_data.get('total_clicks', 0):,}</div>
+                <div style="font-size:11px; color:#1a73e8; margin-top:2px;">Google Search Traffic</div>
             </div>
             """, unsafe_allow_html=True)
         with wl_k2:
             st.markdown(f"""
             <div class="gsc-scorecard">
-                <div style="font-size:11px; color:#94a3b8; font-family:'JetBrains Mono',monospace;">TOTAL IMPRESSIONS</div>
-                <div style="font-size:26px; font-weight:800; color:#818cf8; margin-top:4px;">{overview_data.get('total_impressions', 0):,}</div>
-                <div style="font-size:11px; color:#818cf8; margin-top:2px;">Brand Search Visibility</div>
+                <div style="font-size:11px; font-weight:700; color:#5f6368; font-family:'Roboto', 'Google Sans', Arial, sans-serif;">TOTAL IMPRESSIONS</div>
+                <div style="font-size:26px; font-weight:800; color:#9334e6; margin-top:4px;">{overview_data.get('total_impressions', 0):,}</div>
+                <div style="font-size:11px; color:#9334e6; margin-top:2px;">Brand Search Visibility</div>
             </div>
             """, unsafe_allow_html=True)
         with wl_k3:
             st.markdown(f"""
             <div class="gsc-scorecard">
-                <div style="font-size:11px; color:#94a3b8; font-family:'JetBrains Mono',monospace;">AVERAGE CTR</div>
-                <div style="font-size:26px; font-weight:800; color:#10b981; margin-top:4px;">{overview_data.get('avg_ctr', 0)}%</div>
-                <div style="font-size:11px; color:#10b981; margin-top:2px;">Search Click Rate</div>
+                <div style="font-size:11px; font-weight:700; color:#5f6368; font-family:'Roboto', 'Google Sans', Arial, sans-serif;">AVERAGE CTR</div>
+                <div style="font-size:26px; font-weight:800; color:#137333; margin-top:4px;">{overview_data.get('avg_ctr', 0)}%</div>
+                <div style="font-size:11px; color:#137333; margin-top:2px;">Search Click Rate</div>
             </div>
             """, unsafe_allow_html=True)
         with wl_k4:
             st.markdown(f"""
             <div class="gsc-scorecard">
-                <div style="font-size:11px; color:#94a3b8; font-family:'JetBrains Mono',monospace;">AVERAGE POSITION</div>
-                <div style="font-size:26px; font-weight:800; color:#fbbf24; margin-top:4px;">{overview_data.get('avg_position', 0)}</div>
-                <div style="font-size:11px; color:#fbbf24; margin-top:2px;">Overall Google Rank</div>
+                <div style="font-size:11px; font-weight:700; color:#5f6368; font-family:'Roboto', 'Google Sans', Arial, sans-serif;">AVERAGE POSITION</div>
+                <div style="font-size:26px; font-weight:800; color:#e37400; margin-top:4px;">{overview_data.get('avg_position', 0)}</div>
+                <div style="font-size:11px; color:#e37400; margin-top:2px;">Overall Google Rank</div>
             </div>
             """, unsafe_allow_html=True)
 
@@ -7522,13 +7530,13 @@ elif page == "💼 White-Label Client Portal":
 elif page == "🔮 Predictive AI Traffic Forecaster":
     render_back_to_overview("traffic_forecast")
     st.markdown("""
-    <div style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(56, 189, 248, 0.35); border-radius:14px; padding:22px; margin-bottom:24px; backdrop-filter:blur(10px);">
+    <div style="background:#ffffff; border:1px solid rgba(26, 115, 232, 0.35); border-radius:8px; padding:22px; margin-bottom:24px; backdrop-filter:blur(10px);">
         <div style="display:flex; justify-content:space-between; align-items:center;">
             <div>
-                <div style="font-size:22px; font-weight:800; color:#38bdf8; letter-spacing:-0.4px;">🔮 PREDICTIVE AI TRAFFIC & REVENUE FORECASTER</div>
-                <div style="font-size:13px; color:#94a3b8; margin-top:4px;">Machine learning time-series forecasting based on up to 16 months of historical Search Console daily trends. Generates 30-90 day forward trajectories with confidence bounds.</div>
+                <div style="font-size:22px; font-weight:400; color:#38bdf8; letter-spacing:-0.4px;">🔮 PREDICTIVE AI TRAFFIC & REVENUE FORECASTER</div>
+                <div style="font-size:13px; color:#5f6368; margin-top:4px;">Machine learning time-series forecasting based on up to 16 months of historical Search Console daily trends. Generates 30-90 day forward trajectories with confidence bounds.</div>
             </div>
-            <div style="background:rgba(56, 189, 248, 0.12); border:1px solid rgba(56, 189, 248, 0.35); padding:6px 14px; border-radius:8px; font-size:12px; font-family:'JetBrains Mono',monospace; color:#38bdf8; font-weight:700;">● TIME-SERIES ML</div>
+            <div style="background:rgba(26, 115, 232, 0.12); border:1px solid rgba(26, 115, 232, 0.35); padding:6px 14px; border-radius:8px; font-size:12px; font-family:'Roboto', 'Google Sans', Arial, sans-serif; color:#1a73e8; font-weight:700;">● TIME-SERIES ML</div>
         </div>
     </div>
     """, unsafe_allow_html=True)
@@ -7547,31 +7555,31 @@ elif page == "🔮 Predictive AI Traffic Forecaster":
     with sc1:
         st.markdown(f"""
         <div class="gsc-scorecard">
-            <div style="font-size:11px; color:#94a3b8; font-family:'JetBrains Mono',monospace;">PAST HISTORICAL CLICKS</div>
-            <div style="font-size:26px; font-weight:800; color:#38bdf8; margin-top:4px;">{f_metrics['past_total_clicks']:,}</div>
-            <div style="font-size:11px; color:#38bdf8; margin-top:2px;">Recorded Search Traffic</div>
+            <div style="font-size:11px; color:#5f6368; font-family:'Roboto', 'Google Sans', Arial, sans-serif;">PAST HISTORICAL CLICKS</div>
+            <div style="font-size:26px; font-weight:800; color:#1a73e8; margin-top:4px;">{f_metrics['past_total_clicks']:,}</div>
+            <div style="font-size:11px; color:#1a73e8; margin-top:2px;">Recorded Search Traffic</div>
         </div>
         """, unsafe_allow_html=True)
     with sc2:
         st.markdown(f"""
         <div class="gsc-scorecard">
-            <div style="font-size:11px; color:#94a3b8; font-family:'JetBrains Mono',monospace;">PROJECTED CLICKS ({f_days}D)</div>
-            <div style="font-size:26px; font-weight:800; color:#10b981; margin-top:4px;">{f_metrics['projected_total_clicks']:,}</div>
-            <div style="font-size:11px; color:#10b981; margin-top:2px;">Avg ~{f_metrics['daily_projected_avg']} clicks/day</div>
+            <div style="font-size:11px; color:#5f6368; font-family:'Roboto', 'Google Sans', Arial, sans-serif;">PROJECTED CLICKS ({f_days}D)</div>
+            <div style="font-size:26px; font-weight:800; color:#137333; margin-top:4px;">{f_metrics['projected_total_clicks']:,}</div>
+            <div style="font-size:11px; color:#137333; margin-top:2px;">Avg ~{f_metrics['daily_projected_avg']} clicks/day</div>
         </div>
         """, unsafe_allow_html=True)
     with sc3:
         st.markdown(f"""
         <div class="gsc-scorecard">
-            <div style="font-size:11px; color:#94a3b8; font-family:'JetBrains Mono',monospace;">ESTIMATED REVENUE VALUE</div>
-            <div style="font-size:26px; font-weight:800; color:#f59e0b; margin-top:4px;">${f_metrics['projected_total_value']:,.2f}</div>
-            <div style="font-size:11px; color:#f59e0b; margin-top:2px;">At ${f_val:.2f} per organic click</div>
+            <div style="font-size:11px; color:#5f6368; font-family:'Roboto', 'Google Sans', Arial, sans-serif;">ESTIMATED REVENUE VALUE</div>
+            <div style="font-size:26px; font-weight:800; color:#e37400; margin-top:4px;">${f_metrics['projected_total_value']:,.2f}</div>
+            <div style="font-size:11px; color:#e37400; margin-top:2px;">At ${f_val:.2f} per organic click</div>
         </div>
         """, unsafe_allow_html=True)
     with sc4:
         st.markdown(f"""
         <div class="gsc-scorecard">
-            <div style="font-size:11px; color:#94a3b8; font-family:'JetBrains Mono',monospace;">TRAFFIC MOMENTUM</div>
+            <div style="font-size:11px; color:#5f6368; font-family:'Roboto', 'Google Sans', Arial, sans-serif;">TRAFFIC MOMENTUM</div>
             <div style="font-size:20px; font-weight:800; color:{f_metrics['momentum_color']}; margin-top:6px; text-overflow:ellipsis; overflow:hidden; white-space:nowrap;">{f_metrics['momentum_label']}</div>
             <div style="font-size:11px; color:{f_metrics['momentum_color']}; margin-top:4px;">Trend slope: {f_metrics['daily_slope']:+.2f} / day</div>
         </div>
@@ -7591,13 +7599,13 @@ elif page == "🔮 Predictive AI Traffic Forecaster":
 elif page == "🕸️ Internal Linking Network Graph":
     render_back_to_overview("internal_links_graph")
     st.markdown("""
-    <div style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(16, 185, 129, 0.35); border-radius:14px; padding:22px; margin-bottom:24px; backdrop-filter:blur(10px);">
+    <div style="background:#ffffff; border:1px solid rgba(19, 115, 51, 0.35); border-radius:8px; padding:22px; margin-bottom:24px; backdrop-filter:blur(10px);">
         <div style="display:flex; justify-content:space-between; align-items:center;">
             <div>
-                <div style="font-size:22px; font-weight:800; color:#10b981; letter-spacing:-0.4px;">🕸️ INTERACTIVE INTERNAL LINKING GRAPH & PAGERANK</div>
-                <div style="font-size:13px; color:#94a3b8; margin-top:4px;">Visualize how internal link authority flows between your indexed pages. Pinpoint isolated orphan pages with zero incoming links and optimize topical clusters.</div>
+                <div style="font-size:22px; font-weight:400; color:#10b981; letter-spacing:-0.4px;">🕸️ INTERACTIVE INTERNAL LINKING GRAPH & PAGERANK</div>
+                <div style="font-size:13px; color:#5f6368; margin-top:4px;">Visualize how internal link authority flows between your indexed pages. Pinpoint isolated orphan pages with zero incoming links and optimize topical clusters.</div>
             </div>
-            <div style="background:rgba(16, 185, 129, 0.12); border:1px solid rgba(16, 185, 129, 0.35); padding:6px 14px; border-radius:8px; font-size:12px; font-family:'JetBrains Mono',monospace; color:#10b981; font-weight:700;">● PAGERANK ENGINE</div>
+            <div style="background:rgba(19, 115, 51, 0.12); border:1px solid rgba(19, 115, 51, 0.35); padding:6px 14px; border-radius:8px; font-size:12px; font-family:'Roboto', 'Google Sans', Arial, sans-serif; color:#137333; font-weight:700;">● PAGERANK ENGINE</div>
         </div>
     </div>
     """, unsafe_allow_html=True)
@@ -7612,24 +7620,24 @@ elif page == "🕸️ Internal Linking Network Graph":
     with lg_c1:
         st.markdown(f"""
         <div class="gsc-scorecard">
-            <div style="font-size:11px; color:#94a3b8; font-family:'JetBrains Mono',monospace;">MAPPED PAGES</div>
-            <div style="font-size:26px; font-weight:800; color:#38bdf8; margin-top:4px;">{len(nodes_df)}</div>
-            <div style="font-size:11px; color:#38bdf8; margin-top:2px;">Internal Site Nodes</div>
+            <div style="font-size:11px; color:#5f6368; font-family:'Roboto', 'Google Sans', Arial, sans-serif;">MAPPED PAGES</div>
+            <div style="font-size:26px; font-weight:800; color:#1a73e8; margin-top:4px;">{len(nodes_df)}</div>
+            <div style="font-size:11px; color:#1a73e8; margin-top:2px;">Internal Site Nodes</div>
         </div>
         """, unsafe_allow_html=True)
     with lg_c2:
         st.markdown(f"""
         <div class="gsc-scorecard">
-            <div style="font-size:11px; color:#94a3b8; font-family:'JetBrains Mono',monospace;">INTERNAL LINKS</div>
-            <div style="font-size:26px; font-weight:800; color:#10b981; margin-top:4px;">{len(edges_df)}</div>
-            <div style="font-size:11px; color:#10b981; margin-top:2px;">Total Connected Edges</div>
+            <div style="font-size:11px; color:#5f6368; font-family:'Roboto', 'Google Sans', Arial, sans-serif;">INTERNAL LINKS</div>
+            <div style="font-size:26px; font-weight:800; color:#137333; margin-top:4px;">{len(edges_df)}</div>
+            <div style="font-size:11px; color:#137333; margin-top:2px;">Total Connected Edges</div>
         </div>
         """, unsafe_allow_html=True)
     with lg_c3:
-        orphan_col = "#ef4444" if n_orphans > 0 else "#10b981"
+        orphan_col = "#d93025" if n_orphans > 0 else "#137333"
         st.markdown(f"""
         <div class="gsc-scorecard">
-            <div style="font-size:11px; color:#94a3b8; font-family:'JetBrains Mono',monospace;">ORPHAN PAGES</div>
+            <div style="font-size:11px; color:#5f6368; font-family:'Roboto', 'Google Sans', Arial, sans-serif;">ORPHAN PAGES</div>
             <div style="font-size:26px; font-weight:800; color:{orphan_col}; margin-top:4px;">{n_orphans}</div>
             <div style="font-size:11px; color:{orphan_col}; margin-top:2px;">{'Requires Internal Links' if n_orphans > 0 else 'All Pages Linked'}</div>
         </div>
@@ -7637,9 +7645,9 @@ elif page == "🕸️ Internal Linking Network Graph":
     with lg_c4:
         st.markdown(f"""
         <div class="gsc-scorecard">
-            <div style="font-size:11px; color:#94a3b8; font-family:'JetBrains Mono',monospace;">TOP AUTHORITY HUB</div>
-            <div style="font-size:18px; font-weight:800; color:#f59e0b; margin-top:8px; text-overflow:ellipsis; overflow:hidden; white-space:nowrap;">{top_hub}</div>
-            <div style="font-size:11px; color:#f59e0b; margin-top:4px;">Highest PageRank</div>
+            <div style="font-size:11px; color:#5f6368; font-family:'Roboto', 'Google Sans', Arial, sans-serif;">TOP AUTHORITY HUB</div>
+            <div style="font-size:18px; font-weight:800; color:#e37400; margin-top:8px; text-overflow:ellipsis; overflow:hidden; white-space:nowrap;">{top_hub}</div>
+            <div style="font-size:11px; color:#e37400; margin-top:4px;">Highest PageRank</div>
         </div>
         """, unsafe_allow_html=True)
 
@@ -7649,16 +7657,16 @@ elif page == "🕸️ Internal Linking Network Graph":
     tab_lg1, tab_lg2 = st.tabs(["⚡ Strategic Link Recommendations", "📋 Complete Internal PageRank Matrix"])
     with tab_lg1:
         for rec in recs:
-            badge_bg = "rgba(239, 68, 68, 0.15)" if rec["priority"] == "HIGH" else "rgba(56, 189, 248, 0.15)"
-            badge_color = "#ef4444" if rec["priority"] == "HIGH" else "#38bdf8"
+            badge_bg = "rgba(217, 48, 37, 0.15)" if rec["priority"] == "HIGH" else "rgba(26, 115, 232, 0.15)"
+            badge_color = "#d93025" if rec["priority"] == "HIGH" else "#1a73e8"
             st.markdown(f"""
-            <div style="background:rgba(30, 41, 59, 0.6); border:1px solid rgba(148, 163, 184, 0.25); border-radius:10px; padding:14px 18px; margin-bottom:12px;">
+            <div style="background:#ffffff; border:1px solid #dadce0; border-radius:8px; padding:14px 18px; margin-bottom:12px;">
                 <div style="display:flex; justify-content:space-between; align-items:center;">
-                    <div style="font-weight:700; color:#f8fafc; font-size:14px;">{rec['action']}</div>
-                    <div style="background:{badge_bg}; color:{badge_color}; padding:3px 10px; border-radius:6px; font-size:11px; font-weight:700; font-family:'JetBrains Mono',monospace;">{rec['priority']} PRIORITY</div>
+                    <div style="font-weight:700; color:#202124; font-size:14px;">{rec['action']}</div>
+                    <div style="background:{badge_bg}; color:{badge_color}; padding:3px 10px; border-radius:6px; font-size:11px; font-weight:700; font-family:'Roboto', 'Google Sans', Arial, sans-serif;">{rec['priority']} PRIORITY</div>
                 </div>
-                <div style="font-size:12.5px; color:#cbd5e1; margin-top:6px;"><b>Link From:</b> <code>{rec['source_recommended']}</code> ➔ <b>Link To:</b> <code>{rec['target_page']}</code></div>
-                <div style="font-size:12px; color:#94a3b8; margin-top:4px;">💡 {rec['rationale']}</div>
+                <div style="font-size:12.5px; color:#5f6368; margin-top:6px;"><b>Link From:</b> <code>{rec['source_recommended']}</code> ➔ <b>Link To:</b> <code>{rec['target_page']}</code></div>
+                <div style="font-size:12px; color:#5f6368; margin-top:4px;">💡 {rec['rationale']}</div>
             </div>
             """, unsafe_allow_html=True)
 
@@ -7672,13 +7680,13 @@ elif page == "🕸️ Internal Linking Network Graph":
 elif page == "📋 Automated Action Plan & Kanban":
     render_back_to_overview("seo_kanban")
     st.markdown("""
-    <div style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(168, 85, 247, 0.35); border-radius:14px; padding:22px; margin-bottom:24px; backdrop-filter:blur(10px);">
+    <div style="background:#ffffff; border:1px solid rgba(147, 52, 230, 0.35); border-radius:8px; padding:22px; margin-bottom:24px; backdrop-filter:blur(10px);">
         <div style="display:flex; justify-content:space-between; align-items:center;">
             <div>
-                <div style="font-size:22px; font-weight:800; color:#c084fc; letter-spacing:-0.4px;">📋 AUTOMATED SEO ACTION PLAN & PRIORITY KANBAN</div>
-                <div style="font-size:13px; color:#94a3b8; margin-top:4px;">Synthesizes algorithmic discoveries across cannibalization, quick wins, content decay, and CTR gaps into a clear priority execution workflow.</div>
+                <div style="font-size:22px; font-weight:400; color:#c084fc; letter-spacing:-0.4px;">📋 AUTOMATED SEO ACTION PLAN & PRIORITY KANBAN</div>
+                <div style="font-size:13px; color:#5f6368; margin-top:4px;">Synthesizes algorithmic discoveries across cannibalization, quick wins, content decay, and CTR gaps into a clear priority execution workflow.</div>
             </div>
-            <div style="background:rgba(168, 85, 247, 0.12); border:1px solid rgba(168, 85, 247, 0.35); padding:6px 14px; border-radius:8px; font-size:12px; font-family:'JetBrains Mono',monospace; color:#c084fc; font-weight:700;">● WORKFLOW AUTOMATION</div>
+            <div style="background:rgba(147, 52, 230, 0.12); border:1px solid rgba(147, 52, 230, 0.35); padding:6px 14px; border-radius:8px; font-size:12px; font-family:'Roboto', 'Google Sans', Arial, sans-serif; color:#9334e6; font-weight:700;">● WORKFLOW AUTOMATION</div>
         </div>
     </div>
     """, unsafe_allow_html=True)
@@ -7690,36 +7698,36 @@ elif page == "📋 Automated Action Plan & Kanban":
         n_crit = len(tasks_df[tasks_df["column"].str.contains("Critical", na=False)])
         st.markdown(f"""
         <div class="gsc-scorecard">
-            <div style="font-size:11px; color:#94a3b8; font-family:'JetBrains Mono',monospace;">CRITICAL ISSUES</div>
-            <div style="font-size:26px; font-weight:800; color:#ef4444; margin-top:4px;">{n_crit}</div>
-            <div style="font-size:11px; color:#ef4444; margin-top:2px;">Cannibalization / Dilution</div>
+            <div style="font-size:11px; color:#5f6368; font-family:'Roboto', 'Google Sans', Arial, sans-serif;">CRITICAL ISSUES</div>
+            <div style="font-size:26px; font-weight:800; color:#d93025; margin-top:4px;">{n_crit}</div>
+            <div style="font-size:11px; color:#d93025; margin-top:2px;">Cannibalization / Dilution</div>
         </div>
         """, unsafe_allow_html=True)
     with kb2:
         n_qw = len(tasks_df[tasks_df["column"].str.contains("Quick Wins", na=False)])
         st.markdown(f"""
         <div class="gsc-scorecard">
-            <div style="font-size:11px; color:#94a3b8; font-family:'JetBrains Mono',monospace;">QUICK WINS READY</div>
-            <div style="font-size:26px; font-weight:800; color:#38bdf8; margin-top:4px;">{n_qw}</div>
-            <div style="font-size:11px; color:#38bdf8; margin-top:2px;">Striking Distance (Pos 4-20)</div>
+            <div style="font-size:11px; color:#5f6368; font-family:'Roboto', 'Google Sans', Arial, sans-serif;">QUICK WINS READY</div>
+            <div style="font-size:26px; font-weight:800; color:#1a73e8; margin-top:4px;">{n_qw}</div>
+            <div style="font-size:11px; color:#1a73e8; margin-top:2px;">Striking Distance (Pos 4-20)</div>
         </div>
         """, unsafe_allow_html=True)
     with kb3:
         n_med = len(tasks_df[tasks_df["column"].str.contains("Medium", na=False)])
         st.markdown(f"""
         <div class="gsc-scorecard">
-            <div style="font-size:11px; color:#94a3b8; font-family:'JetBrains Mono',monospace;">OPTIMIZATION TASKS</div>
-            <div style="font-size:26px; font-weight:800; color:#f59e0b; margin-top:4px;">{n_med}</div>
-            <div style="font-size:11px; color:#f59e0b; margin-top:2px;">CTR & Content Refresh</div>
+            <div style="font-size:11px; color:#5f6368; font-family:'Roboto', 'Google Sans', Arial, sans-serif;">OPTIMIZATION TASKS</div>
+            <div style="font-size:26px; font-weight:800; color:#e37400; margin-top:4px;">{n_med}</div>
+            <div style="font-size:11px; color:#e37400; margin-top:2px;">CTR & Content Refresh</div>
         </div>
         """, unsafe_allow_html=True)
     with kb4:
         n_done = len(tasks_df[tasks_df["column"].str.contains("Done", na=False)])
         st.markdown(f"""
         <div class="gsc-scorecard">
-            <div style="font-size:11px; color:#94a3b8; font-family:'JetBrains Mono',monospace;">RESOLVED / DONE</div>
-            <div style="font-size:26px; font-weight:800; color:#10b981; margin-top:4px;">{n_done}</div>
-            <div style="font-size:11px; color:#10b981; margin-top:2px;">Validated Best Practices</div>
+            <div style="font-size:11px; color:#5f6368; font-family:'Roboto', 'Google Sans', Arial, sans-serif;">RESOLVED / DONE</div>
+            <div style="font-size:26px; font-weight:800; color:#137333; margin-top:4px;">{n_done}</div>
+            <div style="font-size:11px; color:#137333; margin-top:2px;">Validated Best Practices</div>
         </div>
         """, unsafe_allow_html=True)
 
@@ -7727,30 +7735,30 @@ elif page == "📋 Automated Action Plan & Kanban":
 
     col_crit, col_qw, col_med, col_done = st.columns(4)
     kanban_cols = [
-        (col_crit, "🚨 Critical / High Impact", "#ef4444", "rgba(239, 68, 68, 0.15)"),
-        (col_qw, "⚡ Quick Wins (Low Effort)", "#38bdf8", "rgba(56, 189, 248, 0.15)"),
-        (col_med, "🛠️ Medium Term Optimization", "#f59e0b", "rgba(245, 158, 11, 0.15)"),
-        (col_done, "✅ Done / Resolved", "#10b981", "rgba(16, 185, 129, 0.15)"),
+        (col_crit, "🚨 Critical / High Impact", "#d93025", "rgba(217, 48, 37, 0.15)"),
+        (col_qw, "⚡ Quick Wins (Low Effort)", "#1a73e8", "rgba(26, 115, 232, 0.15)"),
+        (col_med, "🛠️ Medium Term Optimization", "#e37400", "rgba(227, 116, 0, 0.15)"),
+        (col_done, "✅ Done / Resolved", "#137333", "rgba(19, 115, 51, 0.15)"),
     ]
 
     for ui_col, col_name, c_color, c_bg in kanban_cols:
         with ui_col:
             st.markdown(f"""
-            <div style="background:{c_bg}; border:1px solid {c_color}; border-radius:10px; padding:10px 14px; margin-bottom:14px; text-align:center;">
+            <div style="background:{c_bg}; border:1px solid {c_color}; border-radius:8px; padding:10px 14px; margin-bottom:14px; text-align:center;">
                 <div style="font-weight:700; color:{c_color}; font-size:13px;">{col_name}</div>
             </div>
             """, unsafe_allow_html=True)
             tasks_subset = tasks_df[tasks_df["column"] == col_name]
             for _, t in tasks_subset.iterrows():
                 st.markdown(f"""
-                <div style="background:rgba(30, 41, 59, 0.7); border:1px solid rgba(148, 163, 184, 0.25); border-radius:10px; padding:14px; margin-bottom:12px; box-shadow:0 4px 12px rgba(0,0,0,0.2);">
+                <div style="background:#ffffff; border:1px solid #dadce0; border-radius:8px; padding:14px; margin-bottom:12px; box-shadow:0 1px 2px rgba(60,64,67,0.1);">
                     <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
-                        <span style="font-size:11px; font-family:'JetBrains Mono',monospace; color:#94a3b8;">{t['task_id']}</span>
-                        <span style="font-size:10px; background:rgba(56, 189, 248, 0.2); color:#38bdf8; padding:2px 8px; border-radius:6px; font-weight:700;">{t['estimated_lift']}</span>
+                        <span style="font-size:11px; font-family:'Roboto', 'Google Sans', Arial, sans-serif; color:#5f6368;">{t['task_id']}</span>
+                        <span style="font-size:10px; background:rgba(26, 115, 232, 0.2); color:#1a73e8; padding:2px 8px; border-radius:6px; font-weight:700;">{t['estimated_lift']}</span>
                     </div>
-                    <div style="font-size:13px; font-weight:700; color:#f8fafc; line-height:1.3; margin-bottom:4px;">{t['title']}</div>
-                    <div style="font-size:11.5px; color:#cbd5e1; margin-bottom:8px;">{t['detail']}</div>
-                    <div style="font-size:11px; color:#94a3b8; background:rgba(15, 23, 42, 0.6); padding:8px; border-radius:6px; border-left:3px solid {c_color};">
+                    <div style="font-size:13px; font-weight:700; color:#202124; line-height:1.3; margin-bottom:4px;">{t['title']}</div>
+                    <div style="font-size:11.5px; color:#5f6368; margin-bottom:8px;">{t['detail']}</div>
+                    <div style="font-size:11px; color:#5f6368; background:#f8f9fa; padding:8px; border-radius:6px; border-left:3px solid {c_color};">
                         <b>Action:</b> {t['action']}
                     </div>
                 </div>
@@ -7765,13 +7773,13 @@ elif page == "📋 Automated Action Plan & Kanban":
 elif page == "⚔️ Free Competitor On-Page Auditor":
     render_back_to_overview("competitor_audit")
     st.markdown("""
-    <div style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(244, 63, 94, 0.35); border-radius:14px; padding:22px; margin-bottom:24px; backdrop-filter:blur(10px);">
+    <div style="background:#ffffff; border:1px solid rgba(217, 48, 37, 0.35); border-radius:8px; padding:22px; margin-bottom:24px; backdrop-filter:blur(10px);">
         <div style="display:flex; justify-content:space-between; align-items:center;">
             <div>
-                <div style="font-size:22px; font-weight:800; color:#f43f5e; letter-spacing:-0.4px;">⚔️ FREE COMPETITOR ON-PAGE & CONTENT GAP AUDITOR</div>
-                <div style="font-size:13px; color:#94a3b8; margin-top:4px;">Compare any of your pages head-to-head against a competitor ranking on Page 1. Audits word count, heading hierarchy, meta tags, and reveals missing topical subtopics—100% free with zero paid third-party APIs.</div>
+                <div style="font-size:22px; font-weight:400; color:#f43f5e; letter-spacing:-0.4px;">⚔️ FREE COMPETITOR ON-PAGE & CONTENT GAP AUDITOR</div>
+                <div style="font-size:13px; color:#5f6368; margin-top:4px;">Compare any of your pages head-to-head against a competitor ranking on Page 1. Audits word count, heading hierarchy, meta tags, and reveals missing topical subtopics—100% free with zero paid third-party APIs.</div>
             </div>
-            <div style="background:rgba(244, 63, 94, 0.12); border:1px solid rgba(244, 63, 94, 0.35); padding:6px 14px; border-radius:8px; font-size:12px; font-family:'JetBrains Mono',monospace; color:#f43f5e; font-weight:700;">● ZERO-COST SERP AUDIT</div>
+            <div style="background:rgba(217, 48, 37, 0.12); border:1px solid rgba(217, 48, 37, 0.35); padding:6px 14px; border-radius:8px; font-size:12px; font-family:'Roboto', 'Google Sans', Arial, sans-serif; color:#d93025; font-weight:700;">● ZERO-COST SERP AUDIT</div>
         </div>
     </div>
     """, unsafe_allow_html=True)
@@ -7802,11 +7810,11 @@ elif page == "⚔️ Free Competitor On-Page Auditor":
     gap_col1, gap_col2 = st.columns([1.4, 1])
     with gap_col1:
         st.markdown("#### 🔍 Missing Topical Sections (Content Gap)")
-        st.markdown("<div style='font-size:12.5px; color:#94a3b8; margin-bottom:12px;'>The following subtopics are covered in your competitor's H2 headings but are missing from your page:</div>", unsafe_allow_html=True)
+        st.markdown("<div style='font-size:12.5px; color:#5f6368; margin-bottom:12px;'>The following subtopics are covered in your competitor's H2 headings but are missing from your page:</div>", unsafe_allow_html=True)
         if missing_t:
             for t in missing_t:
                 st.markdown(f"""
-                <div style="background:rgba(30, 41, 59, 0.6); border-left:3px solid #f43f5e; border-radius:6px; padding:10px 14px; margin-bottom:8px; font-size:13px; color:#f8fafc;">
+                <div style="background:#ffffff; border-left:3px solid #d93025; border-radius:6px; padding:10px 14px; margin-bottom:8px; font-size:13px; color:#202124;">
                     💡 <b>Missing Section:</b> {t}
                 </div>
                 """, unsafe_allow_html=True)
