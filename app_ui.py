@@ -2407,9 +2407,6 @@ def render_auth_page(auth_url=None, is_dark=False):
       - Google "G" logo, "Sign in" heading, "to continue to GSC Pro" subtext
       - Google Account Email input (plain Google-style outline field)
       - Primary Action: Continue with Google (solid Google-blue button)
-      - Center Divider: OR EXPLORE SANDBOX
-      - Secondary Action: Explore Live Demo Sandbox (outlined secondary button)
-      - Trust Box: Read-Only & In-Memory notice (light grey, Google palette)
       - 2 Sleek Expanders: Service Account JSON & Setup Guide with circular chevrons
       - Google-style Bottom Footer: language selector look + Help / Privacy / Terms links
     """
@@ -2520,29 +2517,6 @@ def render_auth_page(auth_url=None, is_dark=False):
         border-color: #1765cc !important;
         color: #ffffff !important;
         box-shadow: 0 1px 3px rgba(60, 64, 67, 0.3) !important;
-    }
-
-    /* Secondary Live Demo Sandbox Button (Warm Amber) */
-    .st-key-btn_auth_demo_explore {
-        margin: 0 40px 16px 40px !important;
-    }
-    .st-key-btn_auth_demo_explore button {
-        background-color: #ffffff !important;
-        color: #1a73e8 !important;
-        border: 1px solid #dadce0 !important;
-        box-shadow: none !important;
-        font-weight: 500 !important;
-        font-size: 14px !important;
-        height: 40px !important;
-        border-radius: 8px !important;
-        width: 100% !important;
-        transition: all 0.2s ease !important;
-    }
-    .st-key-btn_auth_demo_explore button:hover {
-        background-color: #f8f9fa !important;
-        border-color: #dadce0 !important;
-        color: #1765cc !important;
-        box-shadow: none !important;
     }
 
     /* Sleek Expanders matching Stitch Mockup */
@@ -2666,6 +2640,11 @@ def render_auth_page(auth_url=None, is_dark=False):
                             pass
                     st.session_state.target_oauth_url = target_oauth_url
                 else:
+                    if not email_val:
+                        # No email entered and no OAuth configured: enter the
+                        # demo workspace directly, exactly like the demo login.
+                        _handle_demo_login()
+                        return
                     raw_email = email_val or "google.user@gmail.com"
                     if "@" not in raw_email:
                         raw_email = f"{raw_email}@gmail.com"
@@ -2708,39 +2687,6 @@ def render_auth_page(auth_url=None, is_dark=False):
                 oauth_url_val = st.session_state.target_oauth_url
                 _render_safe_html(f'<meta http-equiv="refresh" content="0; url={oauth_url_val}">')
                 st.link_button("👉 Click here to complete Google Sign-In", oauth_url_val, use_container_width=True)
-
-            # Divider: OR EXPLORE SANDBOX
-            _render_safe_html("""
-            <div style="display: flex; align-items: center; margin: 16px 40px 18px 40px;">
-                <div style="flex: 1; height: 1px; background: #dadce0;"></div>
-                <span style="padding: 0 12px; color: #5f6368; font-size: 10.5px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase;">
-                    OR EXPLORE SANDBOX
-                </span>
-                <div style="flex: 1; height: 1px; background: #dadce0;"></div>
-            </div>
-            """)
-
-            # Secondary Action: Explore Live Demo Sandbox
-            st.button(
-                "⚡ Explore Live Demo Sandbox",
-                key="btn_auth_demo_explore",
-                on_click=_handle_demo_login,
-                use_container_width=True,
-                help="Load enterprise sample dataset to preview all 27 dashboard tools"
-            )
-
-            # Read-Only Trust Banner (inside the card)
-            _render_safe_html("""
-            <div style="margin: 18px 40px 0 40px; background: #f8f9fa; border: 1px solid #dadce0; border-radius: 8px; padding: 12px 14px; display: flex; align-items: center; gap: 10px;">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5f6368" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;">
-                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
-                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
-                </svg>
-                <div style="font-size: 11.5px; color: #5f6368; line-height: 1.45;">
-                    <b style="color: #202124;">Read-Only &amp; In-Memory:</b> Your credentials and Search Console telemetry are processed in strictly isolated, volatile memory sessions.
-                </div>
-            </div>
-            """)
 
         # 4. Expandable Options Below Card
         with st.expander("Enterprise: Connect via Service Account JSON        Recommended for orgs", expanded=False):
